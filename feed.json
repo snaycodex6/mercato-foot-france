@@ -1,12 +1,12 @@
 {
   "items": [
     {
-      "id": "gdelt-e85c952f92ecc27669309867",
-      "title": "Ligue des Champions : le Slavia surprend le Bayern, le FC Barcelone vient à bout de Manchester City",
+      "id": "gdelt-c0916bbb278b148d3d416544",
+      "title": "Ligue des Champions : la sortie provocatrice de Luis Enrique sur le Real Madrid et le FC Barcelone",
       "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a7369255778454448366-ligue-des-champions-le-slavia-surprend-le-bayern-le-barca-vient-a-bout-de-manchester-city",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/barca-6b1876158a917.jpg",
-      "publishedAt": "2026-12-08T22:01:45.000Z",
+      "url": "https://www.footmercato.net/a3222904587560018022-ligue-des-champions-la-sortie-provocatrice-de-luis-enrique-sur-le-real-madrid-et-le-fc-barcelone",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine317328-1920x1080.jpg",
+      "publishedAt": "2026-12-09T13:32:00.000Z",
       "category": "news",
       "source": {
         "id": "footmercato.net",
@@ -14,25 +14,100 @@
         "websiteURL": "https://footmercato.net"
       },
       "teams": [
+        "real-madrid",
+        "barcelona"
+      ],
+      "topics": [
+        "real-madrid",
         "barcelona",
+        "champions-league"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 96
+    },
+    {
+      "id": "gdelt-339e1af4eadab9f888aba0a4",
+      "title": "Paris FC : Sinayoko lance le derby face au PSG",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a4223583857519788613-paris-fc-sinayoko-lance-le-derby-face-au-psg",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsfrthree243956-1920x1080.jpg",
+      "publishedAt": "2026-12-09T13:32:00.000Z",
+      "category": "news",
+      "source": {
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
+      },
+      "teams": [
+        "psg",
+        "paris-fc",
+        "derby"
+      ],
+      "topics": [
+        "psg",
+        "paris-fc",
+        "derby"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 96
+    },
+    {
+      "id": "gdelt-fceaf0b77fd95a4be3a15d4b",
+      "title": "Manchester City : Enzo Maresca annonce les trois favoris de la Ligue des Champions",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a4665555124743811641-manchester-city-enzo-maresca-voit-barcelone-parmi-les-favoris-de-la-ligue-des-champions",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/enzo-maresca-2425.jpg",
+      "publishedAt": "2026-12-09T08:02:57.000Z",
+      "category": "news",
+      "source": {
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
+      },
+      "teams": [
         "man-city"
       ],
       "topics": [
-        "barcelona",
         "man-city",
         "champions-league"
       ],
-      "reliability": "reported",
+      "reliability": "confirmed",
       "sourceTier": "recognized",
-      "qualityScore": 94.7
+      "qualityScore": 95.2
     },
     {
-      "id": "gdelt-5ecbf1ef560f32d2f2d4fece",
-      "title": "Ligue des Champions : le PSG arrache un nul miraculeux face à Aston Villa",
+      "id": "gdelt-b5730304cf7449ff4f7ed74b",
+      "title": "Orléans pour enchaîner, Caen veut éviter de sombrer : les enjeux du premier match de la 15e journée de Ligue 3",
+      "summary": "Publication référencée chez foot-national.com. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.foot-national.com/actus/orleans-pour-enchainer-caen-veut-eviter-de-sombrer-les-enjeux-du-premier-match-de-la-15e-journee-de-ligue-3-968392",
+      "imageURL": "https://media.foot-national.com/18/2026/12/photo_article/968392/393446/1200-L-orlans-pour-enchaner-caen-veut-viter-de-sombrer-les-enjeux-du-premier-match-de-la-15e-journe-de-ligue-3.jpg",
+      "publishedAt": "2026-12-09T14:17:00.000Z",
+      "category": "news",
+      "source": {
+        "id": "foot-national.com",
+        "name": "foot-national.com",
+        "websiteURL": "https://foot-national.com"
+      },
+      "teams": [
+        "caen"
+      ],
+      "topics": [
+        "caen",
+        "ligue-3"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 92.4
+    },
+    {
+      "id": "gdelt-7ae1c306588a4129737cadc6",
+      "title": "Le Real Madrid se paie Arsenal",
       "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a2900234197642308111-ligue-des-champions-le-psg-arrache-un-nul-miraculeux-face-a-aston-villa",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine514831-1920x1080.jpg",
-      "publishedAt": "2026-12-08T21:51:53.000Z",
+      "url": "https://www.footmercato.net/a9040191308919208336-le-real-madrid-se-paie-arsenal",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/real-jubel.jpg",
+      "publishedAt": "2026-12-09T13:32:00.000Z",
       "category": "news",
       "source": {
         "id": "footmercato.net",
@@ -40,77 +115,24 @@
         "websiteURL": "https://footmercato.net"
       },
       "teams": [
-        "psg",
-        "aston-villa"
+        "real-madrid",
+        "arsenal"
       ],
       "topics": [
-        "psg",
-        "aston-villa",
-        "champions-league"
+        "real-madrid",
+        "arsenal"
       ],
       "reliability": "reported",
       "sourceTier": "recognized",
-      "qualityScore": 94.6
+      "qualityScore": 92
     },
     {
-      "id": "gdelt-a5edd56a845869ebfefb764b",
-      "title": "Ligue 1 : OM - OGC Nice : les explications lunaires de Patrick Vallauri après sa condamnation pour propos racistes",
-      "summary": "Publication référencée chez madeinfoot.ouest-france.fr. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-om-ogc-nice-les-explications-lunaires-de-patrick-vallauri-apres-sa-condamnation-pour-propos-racistes-548400.html",
-      "imageURL": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/zoom/l1-20230331143959-3077.jpg",
-      "publishedAt": "2026-12-08T15:50:00.000Z",
-      "category": "news",
-      "source": {
-        "id": "madeinfoot.ouest-france.fr",
-        "name": "madeinfoot.ouest-france.fr",
-        "websiteURL": "https://madeinfoot.ouest-france.fr"
-      },
-      "teams": [
-        "nice"
-      ],
-      "topics": [
-        "nice",
-        "ligue-1",
-        "switzerland"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 91.6
-    },
-    {
-      "id": "gdelt-9fea75fcf1bbc07e9a0bcbff",
-      "title": "Paris FC : Un cadre du PFC est très incertain pour le derby face au PSG",
-      "summary": "Publication référencée chez madeinfoot.ouest-france.fr. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://madeinfoot.ouest-france.fr/infos/article-paris-fc-un-cadre-du-pfc-est-tres-incertain-pour-le-derby-face-au-psg-548398.html",
-      "imageURL": "https://madeinfoot.ouest-france.fr/photos/ligue-2/2024/zoom/l2-20241012202250-8864.jpg",
-      "publishedAt": "2026-12-08T15:25:00.000Z",
-      "category": "news",
-      "source": {
-        "id": "madeinfoot.ouest-france.fr",
-        "name": "madeinfoot.ouest-france.fr",
-        "websiteURL": "https://madeinfoot.ouest-france.fr"
-      },
-      "teams": [
-        "psg",
-        "paris-fc",
-        "derby"
-      ],
-      "topics": [
-        "psg",
-        "paris-fc",
-        "derby"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 91.4
-    },
-    {
-      "id": "gdelt-81962973b1e1c19195d24481",
-      "title": "Ligue des Champions : le Bayern Munich hallucine après son humiliation contre le Slavia Prague",
+      "id": "gdelt-a138850a8353a3ed3c8174a5",
+      "title": "LOSC : Maxima Goffi affole déjà la Premier League",
       "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a7505584936038389418-ligue-des-champions-le-bayern-vit-tres-mal-son-humiliation-contre-le-slavia-prague",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosten244254.jpg",
-      "publishedAt": "2026-12-08T22:59:28.000Z",
+      "url": "https://www.footmercato.net/a3962031662146084317-losc-maxima-goffi-affole-deja-la-premier-league",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/losc-extetieur.jpg",
+      "publishedAt": "2026-12-09T13:32:00.000Z",
       "category": "news",
       "source": {
         "id": "footmercato.net",
@@ -118,507 +140,69 @@
         "websiteURL": "https://footmercato.net"
       },
       "teams": [
-        "bayern"
+        "lille"
       ],
       "topics": [
-        "bayern",
-        "champions-league"
+        "lille",
+        "premier-league"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 92
+    },
+    {
+      "id": "gdelt-20369a22ff0cc870bddcee41",
+      "title": "Mercato PSG : il y a urgence !",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a3757599894714360735-mercato-psg-il-y-a-urgence",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine515151-1920x1080.jpg",
+      "publishedAt": "2026-12-09T14:00:06.000Z",
+      "category": "transfers",
+      "source": {
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
+      },
+      "teams": [
+        "psg"
+      ],
+      "topics": [
+        "psg"
       ],
       "reliability": "reported",
       "sourceTier": "recognized",
       "qualityScore": 91.2
     },
     {
-      "id": "gdelt-99943b3cea79a2b8597dd24d",
-      "title": "« Si tu n’es pas capable de faire 4-5 passes consécutives…» : Luis Enrique explique la mauvaise prestation du PSG",
+      "id": "gdelt-fcc566c6feef89c8cfa35ea3",
+      "title": "Fenerbahçe : Romelu Lukaku déjà sur le départ",
       "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a6797217711473173018-si-tu-nes-pas-capable-de-faire-4-5-passes-consecutives-luis-enrique-explique-la-mauvaise-prestation-du-psg",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/luis-enrique3.jpg",
-      "publishedAt": "2026-12-08T22:37:03.000Z",
-      "category": "news",
+      "url": "https://www.footmercato.net/a7184735239594194056-fenerbahce-romelu-lukaku-deja-sur-le-depart",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/lukaku-fener.jpg",
+      "publishedAt": "2026-12-09T13:32:00.000Z",
+      "category": "transfers",
       "source": {
         "id": "footmercato.net",
         "name": "footmercato.net",
         "websiteURL": "https://footmercato.net"
       },
       "teams": [
-        "psg",
-        "saint-etienne"
+        "fenerbahce"
       ],
       "topics": [
-        "psg",
-        "saint-etienne"
+        "fenerbahce"
       ],
       "reliability": "reported",
       "sourceTier": "recognized",
       "qualityScore": 91
     },
     {
-      "id": "gdelt-881aa65e4bd755c3b711fc70",
-      "title": "beIN Sports annonce l’acquisition des droits de la Ligue 1 jusqu’en 2032",
+      "id": "gdelt-afb3e4cadc4f032fba3b3b17",
+      "title": "PSG : le Betis s'attend au départ d'Abde Ezzalzouli !",
       "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a6674358148827926290-bein-sports-annonce-lacquisition-des-droits-de-la-ligue-1-jusquen-2032",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/beinsport.jpg",
-      "publishedAt": "2026-12-08T18:30:05.000Z",
-      "category": "news",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [],
-      "topics": [
-        "ligue-1"
-      ],
-      "reliability": "confirmed",
-      "sourceTier": "recognized",
-      "qualityScore": 90.9
-    },
-    {
-      "id": "gdelt-39feba8b3be1dfc88f1057cf",
-      "title": "Ligue des Champions : le classement de la 6e journée après les matchs de mardi",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a2975924202024974142-ligue-des-champions-le-classement-de-la-6e-journee-apres-les-matchs-de-mardi",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine515097-1920x1080.jpg",
-      "publishedAt": "2026-12-08T22:12:14.000Z",
-      "category": "news",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [
-        "saint-etienne"
-      ],
-      "topics": [
-        "saint-etienne",
-        "champions-league"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 90.8
-    },
-    {
-      "id": "gdelt-f437a419cbf3ceb1c0988622",
-      "title": "Aston Villa-PSG : les notes du match",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a7531852091759330779-aston-villa-psg-les-notes-du-match",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/aston-villa-psg.jpg",
-      "publishedAt": "2026-12-08T22:00:52.000Z",
-      "category": "news",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [
-        "psg",
-        "aston-villa"
-      ],
-      "topics": [
-        "psg",
-        "aston-villa"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 90.7
-    },
-    {
-      "id": "gdelt-ce5d49e82a129a980d3e94a7",
-      "title": "Mercato PSG : L'entraîneur de l'Athletic Bilbao refroidit le PSG dans le dossier Nico Williams !",
-      "summary": "Publication référencée chez madeinfoot.ouest-france.fr. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-l-entraineur-de-l-athletic-bilbao-refroidit-le-psg-dans-le-dossier-nico-williams-548401.html",
-      "imageURL": "https://madeinfoot.ouest-france.fr/photos/liga/2026/zoom/liga-20261201111415-9960.jpg",
-      "publishedAt": "2026-12-08T15:50:00.000Z",
-      "category": "transfers",
-      "source": {
-        "id": "madeinfoot.ouest-france.fr",
-        "name": "madeinfoot.ouest-france.fr",
-        "websiteURL": "https://madeinfoot.ouest-france.fr"
-      },
-      "teams": [
-        "psg",
-        "athletic-bilbao"
-      ],
-      "topics": [
-        "psg",
-        "athletic-bilbao"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 90.6
-    },
-    {
-      "id": "gdelt-77cf3d01fa8b5a70bb20b1a1",
-      "title": "OFFICIEL : Declan Rice prolonge à Arsenal !",
-      "summary": "Publication référencée chez onzemondial.com. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.onzemondial.com/transferts/officiel-declan-rice-prolonge-a-arsenal-1013945",
-      "imageURL": "https://static.onzemondial.com/8/2026/12/photo_article/1013945/412273/1200-L-officiel-declan-rice-prolonge-arsenal.jpg",
-      "publishedAt": "2026-12-08T11:54:39.000Z",
-      "category": "transfers",
-      "source": {
-        "id": "onzemondial.com",
-        "name": "onzemondial.com",
-        "websiteURL": "https://onzemondial.com"
-      },
-      "teams": [
-        "arsenal"
-      ],
-      "topics": [
-        "arsenal"
-      ],
-      "reliability": "confirmed",
-      "sourceTier": "recognized",
-      "qualityScore": 90.6
-    },
-    {
-      "id": "gdelt-2838203c46c17b011d9d9f3e",
-      "title": "Ligue des Champions : le but de Leon Goretzka, qui s’amuse avec la défense du PSG",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a8040741639867228065-ligue-des-champions-le-but-de-leon-goretzka-qui-samuse-avec-la-defense-du-psg",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/leon-goretzka-2627-3.jpg",
-      "publishedAt": "2026-12-08T20:49:37.000Z",
-      "category": "news",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [
-        "psg"
-      ],
-      "topics": [
-        "psg",
-        "champions-league"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 90.1
-    },
-    {
-      "id": "gdelt-997e2a67fb0414d90ba14d90",
-      "title": "OGC Nice : Le club se sépare des deux auteurs de la vidéo raciste tournée au Vélodrome (officiel)",
-      "summary": "Publication référencée chez madeinfoot.ouest-france.fr. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://madeinfoot.ouest-france.fr/infos/article-ogc-nice-le-club-se-separe-des-deux-auteurs-de-la-video-raciste-tournee-au-velodrome-officiel-548371.html",
-      "imageURL": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/zoom/l1-20250731220651-3310.jpg",
-      "publishedAt": "2026-12-08T10:28:00.000Z",
-      "category": "transfers",
-      "source": {
-        "id": "madeinfoot.ouest-france.fr",
-        "name": "madeinfoot.ouest-france.fr",
-        "websiteURL": "https://madeinfoot.ouest-france.fr"
-      },
-      "teams": [
-        "nice"
-      ],
-      "topics": [
-        "nice"
-      ],
-      "reliability": "confirmed",
-      "sourceTier": "recognized",
-      "qualityScore": 89.9
-    },
-    {
-      "id": "gdelt-4843fe1e189809396b0c86e9",
-      "title": "L’équipe de France U17 (génération U18) qualifiée pour les 1/2 finale de la Coupe du Monde U17 2026, Mathis Chambon titulaire",
-      "summary": "Publication référencée chez allezpaillade.com. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.allezpaillade.com/formation/lequipe-de-france-u17-generation-u18-qualifiee-pour-les-1-2-finale-de-la-coupe-du-monde-u17-2026-mathis-chambon-titulaire/",
-      "imageURL": "https://www.allezpaillade.com/wp-content/uploads/2026/05/B2BD6970-CA5A-4BC6-A8B5-95E3F33D8F94-380x370.jpeg",
-      "publishedAt": "2026-12-08T20:00:00.000Z",
-      "category": "news",
-      "source": {
-        "id": "allezpaillade.com",
-        "name": "allezpaillade.com",
-        "websiteURL": "https://allezpaillade.com"
-      },
-      "teams": [],
-      "topics": [
-        "world-cup",
-        "france"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 89.7
-    },
-    {
-      "id": "gdelt-6720d647212f7e82bd33e9e6",
-      "title": "Ligue des Champions : Pape Gueye sauve Villarreal contre Sabah, grosse opération pour Viking",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a1099453370450057514-ligue-des-champions-pape-gueye-sauve-villarreal-contre-sabah-grosse-operation-pour-viking",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine496513-1920x1080.jpg",
-      "publishedAt": "2026-12-08T19:41:23.000Z",
-      "category": "news",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [
-        "villarreal"
-      ],
-      "topics": [
-        "villarreal",
-        "champions-league"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 89.5
-    },
-    {
-      "id": "gdelt-3b52a2978711adced86e3d43",
-      "title": "FC Barcelone-Manchester City : les compositions officielles",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a1691840885688093169-fc-barcelone-manchester-city-les-compositions-officielles",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/manchester-city-2627-2.jpg",
-      "publishedAt": "2026-12-08T18:49:29.000Z",
-      "category": "news",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [
-        "barcelona",
-        "man-city"
-      ],
-      "topics": [
-        "barcelona",
-        "man-city"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 89.1
-    },
-    {
-      "id": "gdelt-e6bad6ea0419797e51e835d9",
-      "title": "Aston Villa - PSG : les compositions officielles",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a3863275561598040858-aston-villa-psg-les-compositions-officielles",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/luis-enrique-69f1289a1239b.jpg",
-      "publishedAt": "2026-12-08T18:49:03.000Z",
-      "category": "news",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [
-        "psg",
-        "aston-villa"
-      ],
-      "topics": [
-        "psg",
-        "aston-villa"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 89.1
-    },
-    {
-      "id": "gdelt-8ebed6d24febf21753922c39",
-      "title": "FC Barcelone-Manchester City : les compositions probables de ce choc de la 6ème journée de Ligue des champions",
-      "summary": "Publication référencée chez onzemondial.com. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.onzemondial.com/ligue-des-champions/fc-barcelone-manchester-city-les-compositions-probables-de-ce-choc-de-la-6eme-journee-de-ligue-des-champions-1013811",
-      "imageURL": "https://static.onzemondial.com/8/2026/12/photo_article/1013811/412236/1200-L-fc-barcelone-manchester-city-les-compositions-probables-de-ce-choc-de-la-6me-journe-de-ligue-des-champions.jpg",
-      "publishedAt": "2026-12-08T10:45:00.000Z",
-      "category": "news",
-      "source": {
-        "id": "onzemondial.com",
-        "name": "onzemondial.com",
-        "websiteURL": "https://onzemondial.com"
-      },
-      "teams": [
-        "barcelona",
-        "man-city"
-      ],
-      "topics": [
-        "barcelona",
-        "man-city",
-        "champions-league"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 89
-    },
-    {
-      "id": "gdelt-aa022ab79694317459c7b12e",
-      "title": "La DNCG rétrograde Le Havre en Ligue 2 à titre conservatoire !",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a7184099509187437079-la-dncg-retrograde-le-havre-a-titre-conservatoire",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/le-havre-athletic-club-v-paris-fc-ligue-1-mcdonald-s-2025-2.jpg",
-      "publishedAt": "2026-12-08T18:18:01.000Z",
-      "category": "news",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [
-        "le-havre"
-      ],
-      "topics": [
-        "le-havre",
-        "ligue-2"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 88.8
-    },
-    {
-      "id": "gdelt-ef110feef947297c94dafb5b",
-      "title": "Meilleur que le PSG et l’ensemble de la Ligue 2 : Amiens et sa défense de fer retrouvent les sommets",
-      "summary": "Publication référencée chez foot-national.com. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.foot-national.com/actus/meilleur-que-le-psg-et-lensemble-de-la-ligue-2-amiens-et-sa-defense-de-fer-retrouvent-les-sommets-968116",
-      "imageURL": "https://media.foot-national.com/18/2026/12/photo_article/968116/393375/1200-L-meilleur-que-le-psg-et-lensemble-de-la-ligue-2-amiens-et-sa-dfense-de-fer-retrouvent-les-sommets.jpg",
-      "publishedAt": "2026-12-08T10:00:00.000Z",
-      "category": "news",
-      "source": {
-        "id": "foot-national.com",
-        "name": "foot-national.com",
-        "websiteURL": "https://foot-national.com"
-      },
-      "teams": [
-        "psg",
-        "amiens"
-      ],
-      "topics": [
-        "psg",
-        "amiens",
-        "ligue-2"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 88.7
-    },
-    {
-      "id": "gdelt-ccf892d963874e012d513daa",
-      "title": "VfB Stuttgart : Bilel El Khanouss avant le match face au LOSC : \"C'est nous contre tous\"",
-      "summary": "Publication référencée chez madeinfoot.ouest-france.fr. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://madeinfoot.ouest-france.fr/infos/article-vfb-stuttgart-bilel-el-khanouss-avant-le-match-face-au-losc-c-est-nous-contre-tous-548404.html",
-      "imageURL": "https://s2.dmcdn.net/v/hd0Yo1h62kle7Nmyx/x480",
-      "publishedAt": "2026-12-08T16:30:00.000Z",
-      "category": "news",
-      "source": {
-        "id": "madeinfoot.ouest-france.fr",
-        "name": "madeinfoot.ouest-france.fr",
-        "websiteURL": "https://madeinfoot.ouest-france.fr"
-      },
-      "teams": [
-        "lille",
-        "stuttgart"
-      ],
-      "topics": [
-        "lille",
-        "stuttgart"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 87.9
-    },
-    {
-      "id": "gdelt-bbd18473979a5ab51440d55b",
-      "title": "Youth League : le PSG arrache un nul spectaculaire à Aston Villa",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a6657433919664644557-youth-league-le-psg-arrache-un-nul-spectaculaire-a-aston-villa",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/real-madrid-v-paris-saint-germain-uefa-youth-league-2025-2-2.jpg",
-      "publishedAt": "2026-12-08T15:57:31.000Z",
-      "category": "news",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [
-        "psg",
-        "aston-villa"
-      ],
-      "topics": [
-        "psg",
-        "aston-villa"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 87.6
-    },
-    {
-      "id": "gdelt-47c7aa9fbe54714c737ee136",
-      "title": "FC Barcelone : Raphinha se mesure à Erling Haaland",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a1708481865774299400-fc-barcelone-raphinha-se-mesure-a-erling-haaland",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine496370-1920x1080.jpg",
-      "publishedAt": "2026-12-08T23:25:42.000Z",
-      "category": "news",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [
-        "barcelona"
-      ],
-      "topics": [
-        "barcelona"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 87.4
-    },
-    {
-      "id": "gdelt-b32f2fa508d9ed65ccee19bd",
-      "title": "L’Athletic Bilbao climatise définitivement le PSG pour Nico Williams",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a3155438292750255035-athletic-bilbao-edin-terzic-climatise-definitivement-le-psg-pour-nico-williams",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/epaliveeight716478-1920x1080.jpg",
-      "publishedAt": "2026-12-08T15:30:31.000Z",
-      "category": "news",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [
-        "psg",
-        "athletic-bilbao"
-      ],
-      "topics": [
-        "psg",
-        "athletic-bilbao"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 87.4
-    },
-    {
-      "id": "gdelt-fcf572eea57bffbf01876d93",
-      "title": "Ligue 1 : OM - OGC Nice : la DTA sort du silence sur le but victorieux et controversé de Pierre-Emile Højbjerg",
-      "summary": "Publication référencée chez madeinfoot.ouest-france.fr. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-om-ogc-nice-la-dta-sort-du-silence-sur-le-but-victorieux-et-controverse-de-pierre-emile-hojbjerg-548397.html",
-      "imageURL": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/zoom/l1-20261207093340-2313.jpg",
-      "publishedAt": "2026-12-08T15:24:00.000Z",
-      "category": "news",
-      "source": {
-        "id": "madeinfoot.ouest-france.fr",
-        "name": "madeinfoot.ouest-france.fr",
-        "websiteURL": "https://madeinfoot.ouest-france.fr"
-      },
-      "teams": [
-        "nice"
-      ],
-      "topics": [
-        "nice",
-        "ligue-1"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 87.4
-    },
-    {
-      "id": "gdelt-2a56fd77311e8f39952625f1",
-      "title": "JT Foot Mercato : le PSG est fixé pour une de ses priorités",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a2750022887783487470-jt-foot-mercato-le-psg-est-fixe-pour-une-de-ses-priorites",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/nico-williams.jpg",
-      "publishedAt": "2026-12-08T17:21:21.000Z",
+      "url": "https://www.footmercato.net/a3809867486186472068-psg-le-betis-sattend-au-depart-dabde-ezzalzouli",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/abdebetis.jpg",
+      "publishedAt": "2026-12-09T13:32:00.000Z",
       "category": "transfers",
       "source": {
         "id": "footmercato.net",
@@ -633,685 +217,16 @@
       ],
       "reliability": "reported",
       "sourceTier": "recognized",
-      "qualityScore": 87.3
+      "qualityScore": 91
     },
     {
-      "id": "gdelt-7da3365921988e0123b14857",
-      "title": "Real Madrid : Le club madrilène annonce une nouvelle totalement inattendue concernant Florentino Pérez",
-      "summary": "Publication référencée chez madeinfoot.ouest-france.fr. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-le-club-madrilene-annonce-une-nouvelle-totalement-inattendue-concernant-florentino-perez-548380.html",
-      "imageURL": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/zoom/l1-20250425222924-9019.jpg",
-      "publishedAt": "2026-12-08T11:14:00.000Z",
-      "category": "news",
-      "source": {
-        "id": "madeinfoot.ouest-france.fr",
-        "name": "madeinfoot.ouest-france.fr",
-        "websiteURL": "https://madeinfoot.ouest-france.fr"
-      },
-      "teams": [
-        "real-madrid"
-      ],
-      "topics": [
-        "real-madrid"
-      ],
-      "reliability": "confirmed",
-      "sourceTier": "recognized",
-      "qualityScore": 87.3
-    },
-    {
-      "id": "gdelt-74013f456f0e3f28ec45378e",
-      "title": "«Peut-être qu’on va gagner la Ligue des Champions», le Français Ange N’Guessan se lâche après la victoire face au Bayern",
+      "id": "gdelt-4b24752d8a57949099d7edbe",
+      "title": "Mercato : Pierre-Emerick Aubameyang ne laisse pas insensible 2 clubs de Ligue 1",
       "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a3996562958700915775-peut-etre-quon-va-gagner-la-ligue-des-champions-le-francais-ange-nguessan-se-lache-apres-la-victoire-face-au-bayern",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/ange-nguessan.jpg",
-      "publishedAt": "2026-12-08T23:07:22.000Z",
-      "category": "news",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [],
-      "topics": [
-        "champions-league"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 87.2
-    },
-    {
-      "id": "gdelt-9e4c532cdb809238954d5372",
-      "title": "Les U17N du MHSC remportent le derby face aux U17N de l’AS Béziers Foot",
-      "summary": "Publication référencée chez allezpaillade.com. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.allezpaillade.com/formation/les-u17n-du-mhsc-remportent-le-derby-face-aux-u17n-de-las-beziers-foot/",
-      "imageURL": "https://www.allezpaillade.com/wp-content/uploads/2026/08/u17n-formation-380x370.png",
-      "publishedAt": "2026-12-08T23:00:00.000Z",
-      "category": "news",
-      "source": {
-        "id": "allezpaillade.com",
-        "name": "allezpaillade.com",
-        "websiteURL": "https://allezpaillade.com"
-      },
-      "teams": [
-        "derby"
-      ],
-      "topics": [
-        "derby"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 87.2
-    },
-    {
-      "id": "gdelt-34e2d9a24d0274e368ee2a1c",
-      "title": "Arsenal-Real Madrid : Kylian Mbappé présent, le groupe de Mourinho est tombé !",
-      "summary": "Publication référencée chez onzemondial.com. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.onzemondial.com/ligue-des-champions/arsenal-real-madrid-kylian-mbappe-present-le-groupe-de-mourinho-est-tombe-1014027",
-      "imageURL": "https://static.onzemondial.com/8/2026/12/photo_article/1014027/412290/1200-L-arsenal-real-madrid-kylian-mbapp-prsent-le-groupe-de-mourinho-est-tomb.jpg",
-      "publishedAt": "2026-12-08T14:59:14.000Z",
-      "category": "news",
-      "source": {
-        "id": "onzemondial.com",
-        "name": "onzemondial.com",
-        "websiteURL": "https://onzemondial.com"
-      },
-      "teams": [
-        "real-madrid",
-        "arsenal"
-      ],
-      "topics": [
-        "real-madrid",
-        "arsenal"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 87.2
-    },
-    {
-      "id": "gdelt-0d7bdce083c4fee54e9fd0cd",
-      "title": "Le Real Madrid fait une annonce surprenante sur Florentino Perez",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a7551366227190542818-le-real-madrid-fait-une-annonce-surprenante-sur-florentino-perez",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/florentino-perez-2023.jpg",
-      "publishedAt": "2026-12-08T11:06:16.000Z",
-      "category": "news",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [
-        "real-madrid"
-      ],
-      "topics": [
-        "real-madrid"
-      ],
-      "reliability": "confirmed",
-      "sourceTier": "recognized",
-      "qualityScore": 87.2
-    },
-    {
-      "id": "gdelt-0c25bb52d44d9acc837753e5",
-      "title": "« Nous étions la meilleure équipe aujourd’hui » : Goretzka rage après le match nul contre le PSG",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a2449376194726893221-nous-etions-la-meilleure-equipe-aujourdhui-goretzka-rage-apres-le-match-nul-contre-le-psg",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/leon-goretzka-2627-3.jpg",
-      "publishedAt": "2026-12-08T22:52:49.000Z",
-      "category": "news",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [
-        "psg"
-      ],
-      "topics": [
-        "psg"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 87.1
-    },
-    {
-      "id": "gdelt-fb7cb15efc506695053944aa",
-      "title": "PSG : Bertrand Latour s’en prend à Luis Enrique",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a6569647362807026558-psg-bertrand-latour-sen-prend-a-luis-enrique",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/enrique-6ad8d14d5a14d.jpg",
-      "publishedAt": "2026-12-08T22:28:03.000Z",
-      "category": "news",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [
-        "psg"
-      ],
-      "topics": [
-        "psg"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 86.9
-    },
-    {
-      "id": "gdelt-28b7bb3d414efdcc505e67b5",
-      "title": "Mercato Rennes : Un ancien visage bien connu du club tient la corde pour remplacer Arnaud Pouille",
-      "summary": "Publication référencée chez madeinfoot.ouest-france.fr. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-rennes-un-ancien-visage-bien-connu-du-club-tient-la-corde-pour-remplacer-arnaud-pouille-548407.html",
-      "imageURL": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/zoom/l1-20261202094618-8940.jpg",
-      "publishedAt": "2026-12-08T16:30:00.000Z",
+      "url": "https://www.footmercato.net/a9209416930897971772-mercato-pierre-emerick-aubameyang-ne-laisse-pas-insensible-2-clubs-de-ligue-1",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/aubameyang-6a9d30c0ac2a8.jpg",
+      "publishedAt": "2026-12-09T13:32:00.000Z",
       "category": "transfers",
-      "source": {
-        "id": "madeinfoot.ouest-france.fr",
-        "name": "madeinfoot.ouest-france.fr",
-        "websiteURL": "https://madeinfoot.ouest-france.fr"
-      },
-      "teams": [
-        "rennes"
-      ],
-      "topics": [
-        "rennes"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 86.9
-    },
-    {
-      "id": "gdelt-32de572550922445448bb5e8",
-      "title": "Real Madrid : Kylian Mbappé apte pour l'affiche de LDC face à Arsenal ? Le groupe de José Mourinho vient de tomber !",
-      "summary": "Publication référencée chez madeinfoot.ouest-france.fr. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-kylian-mbappe-apte-pour-l-affiche-de-ldc-face-a-arsenal-le-groupe-de-jose-mourinho-vient-de-tomber-548395.html",
-      "imageURL": "https://madeinfoot.ouest-france.fr/photos/buzz/2026/zoom/buzz-20261007093220-6386.jpg",
-      "publishedAt": "2026-12-08T14:34:00.000Z",
-      "category": "news",
-      "source": {
-        "id": "madeinfoot.ouest-france.fr",
-        "name": "madeinfoot.ouest-france.fr",
-        "websiteURL": "https://madeinfoot.ouest-france.fr"
-      },
-      "teams": [
-        "real-madrid",
-        "arsenal"
-      ],
-      "topics": [
-        "real-madrid",
-        "arsenal"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 86.9
-    },
-    {
-      "id": "gdelt-7e622658dd0ed33f7a3b211c",
-      "title": "Dahmani infranchissable à Nantes, Imrane Camara aux commandes : les Talents Foot-National de la 14e journée du groupe C du Championnat U19 National",
-      "summary": "Publication référencée chez foot-national.com. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.foot-national.com/actus/dahmani-infranchissable-a-nantes-imrane-camara-aux-commandes-les-talents-foot-national-de-la-14e-journee-du-groupe-c-du-championnat-u19-national-968225",
-      "imageURL": "https://media.foot-national.com/18/2026/12/photo_article/968225/393403/1200-L-dahmani-infranchissable-nantes-imrane-camara-aux-commandes-les-talents-foot-national-de-la-14e-journe-du-groupe-c-du-championnat-u19-national.jpg",
-      "publishedAt": "2026-12-08T14:28:00.000Z",
-      "category": "news",
-      "source": {
-        "id": "foot-national.com",
-        "name": "foot-national.com",
-        "websiteURL": "https://foot-national.com"
-      },
-      "teams": [
-        "nantes"
-      ],
-      "topics": [
-        "nantes",
-        "switzerland"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 86.9
-    },
-    {
-      "id": "gdelt-456045ec256a8dd2cad4947e",
-      "title": "Real Madrid : le groupe contre Arsenal avec Mbappé et Konaté",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a7035321034950332871-real-madrid-le-groupe-contre-arsenal-avec-mbappe-et-konate",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/diomandembappe.jpg",
-      "publishedAt": "2026-12-08T14:22:26.000Z",
-      "category": "news",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [
-        "real-madrid",
-        "arsenal"
-      ],
-      "topics": [
-        "real-madrid",
-        "arsenal"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 86.9
-    },
-    {
-      "id": "gdelt-56393d1e11f32fa35951032a",
-      "title": "FC Barcelone-Manchester City : chaîne TV, streaming… À quelle heure et où suivre ce choc de la 6ème journée de Ligue des champions ?",
-      "summary": "Publication référencée chez onzemondial.com. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.onzemondial.com/ligue-des-champions/fc-barcelone-manchester-city-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-choc-de-la-6eme-journee-de-ligue-des-champions-1012742",
-      "imageURL": "https://static.onzemondial.com/8/2026/12/photo_article/1012742/411976/1200-L-fc-barcelone-manchester-city-chane-tv-streaming-quelle-heure-et-o-suivre-ce-choc-de-la-6me-journe-de-ligue-des-champions.jpg",
-      "publishedAt": "2026-12-08T06:30:00.000Z",
-      "category": "news",
-      "source": {
-        "id": "onzemondial.com",
-        "name": "onzemondial.com",
-        "websiteURL": "https://onzemondial.com"
-      },
-      "teams": [
-        "barcelona",
-        "man-city"
-      ],
-      "topics": [
-        "barcelona",
-        "man-city",
-        "champions-league"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 86.9
-    },
-    {
-      "id": "gdelt-906fda478ee48012d0f2726e",
-      "title": "Aston Villa : que valent les débuts de la révélation de la Coupe du Monde 2026 Johan Manzambi ?",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a1915143802578124978-aston-villa-que-valent-les-debuts-de-la-revelation-de-la-coupe-du-monde-2026-johan-manzambi",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/johan-manzambi-2627-6ad73a13e1e51.jpg",
-      "publishedAt": "2026-12-08T14:14:22.000Z",
-      "category": "news",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [
-        "aston-villa"
-      ],
-      "topics": [
-        "aston-villa",
-        "world-cup"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 86.8
-    },
-    {
-      "id": "gdelt-87acfbd8ecf2d251f5d5e17e",
-      "title": "Arsenal annonce la prolongation de Declan Rice",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a4176677617721196745-arsenal-annonce-la-prolongation-de-declan-rice",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/declan-rice-2627.jpg",
-      "publishedAt": "2026-12-08T10:20:03.000Z",
-      "category": "news",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [
-        "arsenal"
-      ],
-      "topics": [
-        "arsenal"
-      ],
-      "reliability": "confirmed",
-      "sourceTier": "recognized",
-      "qualityScore": 86.8
-    },
-    {
-      "id": "gdelt-327b837b74b360c7466044b9",
-      "title": "PSG : Safonov ne se prononce pas sur le duel avec Mbaye",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a4436045041359281995-psg-safonov-ne-se-prononce-pas-sur-le-duel-avec-mbaye",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/epaliveeight731887.jpg",
-      "publishedAt": "2026-12-08T22:09:04.000Z",
-      "category": "news",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [
-        "psg"
-      ],
-      "topics": [
-        "psg"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 86.7
-    },
-    {
-      "id": "gdelt-454ef1c9dc210ef46c614cc5",
-      "title": "PSG : Achraf Hakimi réagit aux choix tactiques surprises de Luis Enrique",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a593980092196426749-psg-achraf-hakimi-reagit-aux-choix-tactiques-surprises-de-luis-enrique",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/hakimi-6ae5b279834e4.jpg",
-      "publishedAt": "2026-12-08T22:03:04.000Z",
-      "category": "news",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [
-        "psg"
-      ],
-      "topics": [
-        "psg"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 86.7
-    },
-    {
-      "id": "gdelt-266c44125f48bfb2bf101235",
-      "title": "Real Betis : Dani Ceballos : \"Des similitudes avec le Malaga de Manuel Pellegrini\"",
-      "summary": "Publication référencée chez madeinfoot.ouest-france.fr. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://madeinfoot.ouest-france.fr/infos/article-real-betis-dani-ceballos-des-similitudes-avec-le-malaga-de-manuel-pellegrini-548390.html",
-      "imageURL": "https://s1.dmcdn.net/v/hchBc1h60k9dLqLld/x480",
-      "publishedAt": "2026-12-08T13:50:00.000Z",
-      "category": "news",
-      "source": {
-        "id": "madeinfoot.ouest-france.fr",
-        "name": "madeinfoot.ouest-france.fr",
-        "websiteURL": "https://madeinfoot.ouest-france.fr"
-      },
-      "teams": [
-        "real-betis",
-        "malaga"
-      ],
-      "topics": [
-        "real-betis",
-        "malaga"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 86.6
-    },
-    {
-      "id": "gdelt-2bd62e3931eb99347ecc73d0",
-      "title": "Mercato Rennes : Le Stade Rennais a pris une première grosse décision pour son futur entraîneur",
-      "summary": "Publication référencée chez madeinfoot.ouest-france.fr. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-rennes-le-stade-rennais-a-pris-une-premiere-grosse-decision-pour-son-futur-entraineur-548396.html",
-      "imageURL": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/zoom/l1-20260212180144-3833.jpg",
-      "publishedAt": "2026-12-08T14:58:00.000Z",
-      "category": "transfers",
-      "source": {
-        "id": "madeinfoot.ouest-france.fr",
-        "name": "madeinfoot.ouest-france.fr",
-        "websiteURL": "https://madeinfoot.ouest-france.fr"
-      },
-      "teams": [
-        "rennes"
-      ],
-      "topics": [
-        "rennes"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 86.1
-    },
-    {
-      "id": "gdelt-6c418aec77d04ce434b1a320",
-      "title": "Ligue des champions : le PSG en petite forme à Aston Villa (1-1)",
-      "summary": "Publication référencée chez martinique.franceantilles.fr. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.martinique.franceantilles.fr/actualite/france/ligue-des-champions-le-psg-en-petite-forme-a-aston-villa-1-1-1102356.php",
-      "imageURL": "https://medias.franceantilles.fr/api/v1/images/view/6b189c6250082244e10d199a/width_1000/image.jpg",
-      "publishedAt": "2026-12-09T02:17:00.000Z",
-      "category": "news",
-      "source": {
-        "id": "martinique.franceantilles.fr",
-        "name": "martinique.franceantilles.fr",
-        "websiteURL": "https://martinique.franceantilles.fr"
-      },
-      "teams": [
-        "psg",
-        "aston-villa"
-      ],
-      "topics": [
-        "psg",
-        "aston-villa",
-        "champions-league"
-      ],
-      "reliability": "reported",
-      "sourceTier": "other",
-      "qualityScore": 85.8
-    },
-    {
-      "id": "gdelt-13a33390330e63b35925e7c9",
-      "title": "Real Madrid : l’échange sympa entre Kylian Mbappé et des jeunes supporters",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a107650802246949653-real-madrid-lechange-sympa-entre-kylian-mbappe-et-des-jeunes-supporters",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/mbappe-jubel.jpg",
-      "publishedAt": "2026-12-08T20:13:38.000Z",
-      "category": "news",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [
-        "real-madrid"
-      ],
-      "topics": [
-        "real-madrid"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 85.8
-    },
-    {
-      "id": "gdelt-cb57ddf34df62c869b037cbb",
-      "title": "Real Madrid : José Mourinho a allumé les journalistes en conférence de presse !",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a8338539299691847123-real-madrid-jose-mourinho-a-allume-les-journalistes-en-conference-de-presse",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/mourinho-angry.jpg",
-      "publishedAt": "2026-12-08T20:06:49.000Z",
-      "category": "news",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [
-        "real-madrid"
-      ],
-      "topics": [
-        "real-madrid"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 85.7
-    },
-    {
-      "id": "gdelt-6c9e2c829a97b5d90684b379",
-      "title": "Valenciennes-LOSC : la billetterie ouvre ce jeudi (12h) pour les abonnés LOSC",
-      "summary": "Publication référencée chez losc.fr. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.losc.fr/actualites/2026-12-08/valenciennes-losc-la-billetterie-ouvre-ce-jeudi-12h-en-acces-dedie-aux-abonnes-losc",
-      "imageURL": null,
-      "publishedAt": "2026-12-08T16:02:00.000Z",
-      "category": "news",
-      "source": {
-        "id": "losc.fr",
-        "name": "losc.fr",
-        "websiteURL": "https://losc.fr"
-      },
-      "teams": [
-        "lille",
-        "valenciennes"
-      ],
-      "topics": [
-        "lille",
-        "valenciennes"
-      ],
-      "reliability": "reported",
-      "sourceTier": "official",
-      "qualityScore": 85.7
-    },
-    {
-      "id": "gdelt-60b41e57d1aa7c8fb7d725d2",
-      "title": "L’AS Roma sous la menace d’une exclusion en Ligue des Champions",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a4677041335701036543-las-roma-sous-la-menace-dune-exclusion-en-ligue-des-champions",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/as-roma-v-juventus-fc-serie-a-2.jpg",
-      "publishedAt": "2026-12-08T12:02:44.000Z",
-      "category": "news",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [
-        "roma"
-      ],
-      "topics": [
-        "roma",
-        "champions-league"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 85.7
-    },
-    {
-      "id": "gdelt-5a1dfdb5e2257f36c78edcf7",
-      "title": "Aston Villa-PSG : pourquoi l'Angleterre tremble devant Luis Enrique et ses hommes ?",
-      "summary": "Publication référencée chez onzemondial.com. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.onzemondial.com/ligue-des-champions/aston-villa-psg-pourquoi-langleterre-tremble-devant-luis-enrique-et-ses-hommes-1013917",
-      "imageURL": "https://static.onzemondial.com/8/2026/12/photo_article/1013917/412266/1200-L-aston-villa-psg-pourquoi-l-angleterre-tremble-devant-luis-enrique-et-ses-hommes.jpg",
-      "publishedAt": "2026-12-08T12:01:00.000Z",
-      "category": "news",
-      "source": {
-        "id": "onzemondial.com",
-        "name": "onzemondial.com",
-        "websiteURL": "https://onzemondial.com"
-      },
-      "teams": [
-        "psg",
-        "aston-villa"
-      ],
-      "topics": [
-        "psg",
-        "aston-villa"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 85.7
-    },
-    {
-      "id": "gdelt-110d82a016675a01afad67c9",
-      "title": "Mercato : 130M€ pour Vinicius cet hiver, la grosse décision du Real Madrid",
-      "summary": "Publication référencée chez onzemondial.com. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.onzemondial.com/transferts/mercato-130me-pour-vinicius-cet-hiver-la-grosse-decision-du-real-madrid-1013921",
-      "imageURL": "https://static.onzemondial.com/8/2026/12/photo_article/1013921/412267/1200-L-mercato-130m-pour-vinicius-cet-hiver-la-grosse-dcision-du-real-madrid.jpg",
-      "publishedAt": "2026-12-08T13:28:00.000Z",
-      "category": "transfers",
-      "source": {
-        "id": "onzemondial.com",
-        "name": "onzemondial.com",
-        "websiteURL": "https://onzemondial.com"
-      },
-      "teams": [
-        "real-madrid"
-      ],
-      "topics": [
-        "real-madrid"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 85.4
-    },
-    {
-      "id": "gdelt-0ab04af091f66bcabb5c0093",
-      "title": "Aston Villa joue un mauvais tour au PSG",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a6017523221211901719-aston-villa-joue-un-mauvais-tour-au-psg",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/dembele-6a9bd1d2e1b87.jpg",
-      "publishedAt": "2026-12-08T11:30:00.000Z",
-      "category": "news",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [
-        "psg",
-        "aston-villa"
-      ],
-      "topics": [
-        "psg",
-        "aston-villa"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 85.4
-    },
-    {
-      "id": "gdelt-bba26f500daabef57a74a197",
-      "title": "Aston Villa - PSG : les compositions probables",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a8542210394615623802-aston-villa-psg-les-compositions-probables",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo812222-1920x1080.jpg",
-      "publishedAt": "2026-12-08T11:21:23.000Z",
-      "category": "news",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [
-        "psg",
-        "aston-villa"
-      ],
-      "topics": [
-        "psg",
-        "aston-villa"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 85.3
-    },
-    {
-      "id": "gdelt-ceac9ad7739b063751519cea",
-      "title": "Arsenal - Real Madrid : les compos probables",
-      "summary": "Publication référencée chez real-france.fr. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://real-france.fr/arsenal-real-madrid-compos-probables-ldcj6/",
-      "imageURL": "https://real-france.fr/wp-content/uploads/2026/12/Avant-Match-Arsenal.jpeg",
-      "publishedAt": "2026-12-08T11:18:48.000Z",
-      "category": "news",
-      "source": {
-        "id": "real-france.fr",
-        "name": "real-france.fr",
-        "websiteURL": "https://real-france.fr"
-      },
-      "teams": [
-        "real-madrid",
-        "arsenal"
-      ],
-      "topics": [
-        "real-madrid",
-        "arsenal"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 85.3
-    },
-    {
-      "id": "gdelt-5b5a4f1f2f67905a647be651",
-      "title": "Droits TV : la différence colossale entre la Ligue 1 et les autres championnats",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a2033355826855104786-droits-tv-la-difference-colossale-entre-la-ligue-1-et-les-autres-championnats",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo376717-1920x1080.jpg",
-      "publishedAt": "2026-12-08T19:05:06.000Z",
-      "category": "news",
       "source": {
         "id": "footmercato.net",
         "name": "footmercato.net",
@@ -1323,241 +238,7 @@
       ],
       "reliability": "reported",
       "sourceTier": "recognized",
-      "qualityScore": 85.2
-    },
-    {
-      "id": "gdelt-0f086bc1fa68d63a815f2815",
-      "title": "Le PSG va trancher ce mardi pour son mercato hivernal",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a4458305642223084233-le-psg-va-trancher-ce-mardi-pour-son-mercato-hivernal",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/luis-enrique-luis-campos.jpg",
-      "publishedAt": "2026-12-08T13:08:53.000Z",
-      "category": "transfers",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [
-        "psg"
-      ],
-      "topics": [
-        "psg"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 85.2
-    },
-    {
-      "id": "gdelt-4db7d8286c7b8c499f184eb1",
-      "title": "LDC : Les cotes et pronostics de Arsenal - Real Madrid : notre analyse complète",
-      "summary": "Publication référencée chez madeinfoot.ouest-france.fr. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://madeinfoot.ouest-france.fr/infos/article-ldc-les-cotes-et-pronostics-de-arsenal-real-madrid-notre-analyse-complete-548377.html",
-      "imageURL": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/zoom/ldc-20261021224537-8514.jpg",
-      "publishedAt": "2026-12-08T10:50:00.000Z",
-      "category": "news",
-      "source": {
-        "id": "madeinfoot.ouest-france.fr",
-        "name": "madeinfoot.ouest-france.fr",
-        "websiteURL": "https://madeinfoot.ouest-france.fr"
-      },
-      "teams": [
-        "real-madrid",
-        "arsenal"
-      ],
-      "topics": [
-        "real-madrid",
-        "arsenal"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 85.1
-    },
-    {
-      "id": "gdelt-c3d2f3de8a1337683885e33b",
-      "title": "Champions League : le Real Madrid veut poursuivre son sans-faute face à Arsenal (Direct commenté 21h)",
-      "summary": "Publication référencée chez rtbf.be. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.rtbf.be/article/champions-league-le-real-madrid-veut-poursuivre-son-sans-faute-face-a-arsenal-direct-commente-21h-11827025",
-      "imageURL": "https://static-content.rtbf.be/article/image/1920x1080/a/f/6/e6f34cf7e463c1730692721c49680174.jpg",
-      "publishedAt": "2026-12-09T00:17:00.000Z",
-      "category": "news",
-      "source": {
-        "id": "rtbf.be",
-        "name": "rtbf.be",
-        "websiteURL": "https://rtbf.be"
-      },
-      "teams": [
-        "real-madrid",
-        "arsenal"
-      ],
-      "topics": [
-        "real-madrid",
-        "arsenal",
-        "champions-league"
-      ],
-      "reliability": "reported",
-      "sourceTier": "other",
-      "qualityScore": 84.8
-    },
-    {
-      "id": "gdelt-902f7fd7efc8a5195341c4b0",
-      "title": "LOSC : Ancelotti hallucine devant la crise des droits TV en France",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a7326513350672947500-losc-ancelotti-hallucine-devant-la-crise-des-droits-tv-en-france",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/davide-ancelotti.jpg",
-      "publishedAt": "2026-12-08T18:20:27.000Z",
-      "category": "news",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [
-        "lille"
-      ],
-      "topics": [
-        "lille"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 84.8
-    },
-    {
-      "id": "gdelt-265dd964e217c3cf60576407",
-      "title": "Droits TV : les détails de l’offre victorieuse de beIN Sports pour la Ligue 1",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a8404167144583883647-droits-tv-les-details-de-loffre-victorieuse-de-bein-sports-pour-la-ligue-1",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/beinsport.jpg",
-      "publishedAt": "2026-12-08T18:07:42.000Z",
-      "category": "news",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [],
-      "topics": [
-        "ligue-1"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 84.7
-    },
-    {
-      "id": "gdelt-6635fe528a240a07118ed4d0",
-      "title": "PSG : le superbe hommage de Nasser Al-Khelaïfi à Hakimi et Zaïre-Emery",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a4170223602921920897-psg-le-superbe-hommage-de-nasser-al-khelaifi-a-hakimi-et-zaire-emery",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/nasser-al-khelaifi-2425.jpg",
-      "publishedAt": "2026-12-08T10:03:00.000Z",
-      "category": "news",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [
-        "psg",
-        "saint-etienne"
-      ],
-      "topics": [
-        "psg",
-        "saint-etienne"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 84.7
-    },
-    {
-      "id": "gdelt-4663d6825acf138c685be011",
-      "title": "Droits TV : la LFP a choisi beIN Sports comme nouveau diffuseur de la Ligue 1 !",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a3140952131708345271-droits-tv-la-lfp-a-choisi-bein-sports-comme-nouveau-diffuseur-de-la-ligue-1",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldthree363430-1920x1080.jpg",
-      "publishedAt": "2026-12-08T17:49:32.000Z",
-      "category": "news",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [],
-      "topics": [
-        "ligue-1"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 84.6
-    },
-    {
-      "id": "gdelt-6fac3ff602dcefed2ce76b9c",
-      "title": "Manchester United : longue absence à prévoir pour Leny Yoro",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a7722894772668482947-manchester-united-longue-absence-a-prevoir-pour-leny-yoro",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/yoro-6ab4e612410cc.jpg",
-      "publishedAt": "2026-12-08T17:46:37.000Z",
-      "category": "news",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [
-        "man-united"
-      ],
-      "topics": [
-        "man-united"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 84.6
-    },
-    {
-      "id": "gdelt-88a55a76e8157112c6140570",
-      "title": "Les Émirats arabes unis sont prêts à tout perdre pour bloquer la vente de Manchester City",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a8483690518373435675-les-emirats-arabes-unis-sont-prets-a-tout-perdre-pour-bloquer-la-vente-de-manchester-city",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/scheich-mansour-bin-zayid-al-nahyan.jpg",
-      "publishedAt": "2026-12-08T17:02:20.000Z",
-      "category": "news",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [
-        "man-city"
-      ],
-      "topics": [
-        "man-city"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 84.2
-    },
-    {
-      "id": "gdelt-eeb9b00350f17fbe640a897b",
-      "title": "La presse française met la pression sur la Premier League, l’Angleterre scandalisée par Manchester City",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a8867929091976048062-la-presse-francaise-met-la-pression-sur-la-premier-league-langleterre-scandalisee-par-manchester-city",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/photo-rdp-0812.jpg",
-      "publishedAt": "2026-12-08T09:07:22.000Z",
-      "category": "news",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [
-        "man-city"
-      ],
-      "topics": [
-        "man-city",
-        "premier-league"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 84.2
+      "qualityScore": 91
     },
     {
       "id": "gdelt-82d78073cd3ef368b787b6e1",
@@ -1583,87 +264,15 @@
       ],
       "reliability": "reported",
       "sourceTier": "recognized",
-      "qualityScore": 84.1
+      "qualityScore": 89.6
     },
     {
-      "id": "gdelt-7e30902d1f10ed84a74c5f56",
-      "title": "Cancer colorectal : « Des milliers de vies sauvées… » Le rappel de l'Inserm à ne pas zapper une coloscopie",
-      "summary": "Publication référencée chez 20minutes.fr. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.20minutes.fr/sante/4268691-20261208-cancer-colorectal-milliers-vies-sauvees-rappel-inserm-zapper-coloscopie",
-      "imageURL": "https://img.20mn.fr/wDPD4_8VQGSM3fJOnBauGyk/1444x920_vendredi-a-limoges-des-chercheurs-et-medecins-partageront-leurs-travaux-sur-le-cancer-decouvrez-le-programme-et-les-modalites-d-inscription-pour-cette-journee-de-conferences-photo-d-illustration",
-      "publishedAt": "2026-12-08T16:47:00.000Z",
-      "category": "news",
-      "source": {
-        "id": "20minutes.fr",
-        "name": "20minutes.fr",
-        "websiteURL": "https://20minutes.fr"
-      },
-      "teams": [
-        "lille"
-      ],
-      "topics": [
-        "lille"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 84.1
-    },
-    {
-      "id": "gdelt-ad8382bea33c1cd51dda4dff",
-      "title": "Droits TV : verdict attendu ce soir pour la Ligue 1",
+      "id": "gdelt-d459cd5f9877bb4b6f8063cd",
+      "title": "Aston Villa : John McGinn l’a mauvaise après le nul face au PSG",
       "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a2190237930447937048-droits-tv-verdict-attendu-ce-soir-pour-la-ligue-1",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo376717-1920x1080.jpg",
-      "publishedAt": "2026-12-08T16:36:40.000Z",
-      "category": "news",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [],
-      "topics": [
-        "ligue-1"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 84
-    },
-    {
-      "id": "gdelt-9a11871510b95ee2290fca4c",
-      "title": "Ligue 1 : L'OM candidate au podium, le Stade Rennais se replace et le RC Lens distancé... le classement projeté après la 13e journée de L1",
-      "summary": "Publication référencée chez madeinfoot.ouest-france.fr. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-l-om-candidate-au-podium-le-stade-rennais-se-replace-et-le-rc-lens-distance-le-classement-projete-apres-la-13e-journee-de-l1-548301.html",
-      "imageURL": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/zoom/l1-20261207093345-4113.jpg",
-      "publishedAt": "2026-12-07T16:00:00.000Z",
-      "category": "news",
-      "source": {
-        "id": "madeinfoot.ouest-france.fr",
-        "name": "madeinfoot.ouest-france.fr",
-        "websiteURL": "https://madeinfoot.ouest-france.fr"
-      },
-      "teams": [
-        "lens",
-        "rennes",
-        "saint-etienne"
-      ],
-      "topics": [
-        "lens",
-        "rennes",
-        "saint-etienne",
-        "ligue-1"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 83.7
-    },
-    {
-      "id": "gdelt-d309cd2f359687b34e4eb2f1",
-      "title": "Manchester United : vive altercation après l’intrusion d’un supporter au domicile d’un dirigeant",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a1362621215714372955-manchester-united-vive-altercation-apres-lintrusion-dun-supporter-au-domicile-dun-dirigeant",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/old-trafford-5eb418a1ef2ae.jpg",
-      "publishedAt": "2026-12-08T15:55:56.000Z",
+      "url": "https://www.footmercato.net/a4913173845369938517-aston-villa-john-mcginn-la-mauvaise-apres-le-nul-face-au-psg",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/nicolas-jackson-2627.jpg",
+      "publishedAt": "2026-12-09T08:34:53.000Z",
       "category": "news",
       "source": {
         "id": "footmercato.net",
@@ -1671,14 +280,41 @@
         "websiteURL": "https://footmercato.net"
       },
       "teams": [
-        "man-united"
+        "psg",
+        "aston-villa"
       ],
       "topics": [
-        "man-united"
+        "psg",
+        "aston-villa"
       ],
       "reliability": "reported",
       "sourceTier": "recognized",
-      "qualityScore": 83.6
+      "qualityScore": 89.5
+    },
+    {
+      "id": "gdelt-2cbcc8149e573dad92be47da",
+      "title": "PSG : Aston Villa met fin à une incroyable série de Willian Pacho",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a6464028905018213770-psg-aston-villa-met-fin-a-une-incroyable-serie-de-willian-pacho",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/willian-pacho-psg.jpg",
+      "publishedAt": "2026-12-09T07:31:55.000Z",
+      "category": "news",
+      "source": {
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
+      },
+      "teams": [
+        "psg",
+        "aston-villa"
+      ],
+      "topics": [
+        "psg",
+        "aston-villa"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 89
     },
     {
       "id": "gdelt-5888ad8b72cf3087f1cb63ce",
@@ -1705,15 +341,15 @@
       ],
       "reliability": "reported",
       "sourceTier": "recognized",
-      "qualityScore": 83.4
+      "qualityScore": 89
     },
     {
-      "id": "gdelt-bcaab23c451b9d93a631c824",
-      "title": "Arsenal : Mikel Arteta répond cash sur Vinicius Jr",
+      "id": "gdelt-f38311cc879101c3380c447b",
+      "title": "Bayern Munich : Franck Ribéry et Arjen Robben entrent au Hall of Fame",
       "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a1968386418185722862-arsenal-mikel-arteta-repond-cash-sur-vinicius-jr",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/vinicius-junior-2627-y.jpg",
-      "publishedAt": "2026-12-08T15:27:06.000Z",
+      "url": "https://www.footmercato.net/a8466576387146680928-bayern-munich-franck-ribery-et-arjen-robben-entrent-au-hall-of-fame",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosnine049431.jpg",
+      "publishedAt": "2026-12-09T15:15:01.000Z",
       "category": "news",
       "source": {
         "id": "footmercato.net",
@@ -1721,48 +357,22 @@
         "websiteURL": "https://footmercato.net"
       },
       "teams": [
-        "arsenal"
+        "bayern"
       ],
       "topics": [
-        "arsenal"
+        "bayern"
       ],
       "reliability": "reported",
       "sourceTier": "recognized",
-      "qualityScore": 83.4
+      "qualityScore": 88.8
     },
     {
-      "id": "gdelt-20ded8a01c30f994fd824aeb",
-      "title": "Étranger : Kylian Mbappé (Real Madrid) incertain pour le choc de Ligue des Champions à Arsenal",
-      "summary": "Publication référencée chez foot-national.com. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.foot-national.com/ligue-des-champions/etranger-kylian-mbappe-real-madrid-incertain-pour-le-choc-de-ligue-des-champions-a-arsenal-968166",
-      "imageURL": "https://media.foot-national.com/18/2026/12/photo_article/968166/393388/1200-L-tranger-kylian-mbapp-real-madrid-incertain-pour-le-choc-de-ligue-des-champions-arsenal.jpg",
-      "publishedAt": "2026-12-07T23:32:00.000Z",
-      "category": "news",
-      "source": {
-        "id": "foot-national.com",
-        "name": "foot-national.com",
-        "websiteURL": "https://foot-national.com"
-      },
-      "teams": [
-        "real-madrid",
-        "arsenal"
-      ],
-      "topics": [
-        "real-madrid",
-        "arsenal",
-        "champions-league"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 83.4
-    },
-    {
-      "id": "gdelt-cd7d8131513adb9530ca7df6",
-      "title": "Équipe de France : Deschamps a manqué le dîner annuel de France 98",
+      "id": "gdelt-73eb1e222bc60ab156f67b8f",
+      "title": "Droits TV Ligue 1 : l’OL et l’OM chargent Vincent Labrune et la LFP",
       "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a6970809730247590405-equipe-de-france-deschamps-a-manque-le-diner-annuel-de-france-98",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour659256-1920x1080.jpg",
-      "publishedAt": "2026-12-08T15:06:38.000Z",
+      "url": "https://www.footmercato.net/a487490172006133029-droits-tv-ligue-1-lol-et-lom-chargent-vincent-labrune-et-la-lfp",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine297898-1920x1080.jpg",
+      "publishedAt": "2026-12-09T15:02:12.000Z",
       "category": "news",
       "source": {
         "id": "footmercato.net",
@@ -1771,11 +381,11 @@
       },
       "teams": [],
       "topics": [
-        "france"
+        "ligue-1"
       ],
       "reliability": "reported",
       "sourceTier": "recognized",
-      "qualityScore": 83.2
+      "qualityScore": 88.7
     },
     {
       "id": "gdelt-f8918a2b3b0883a46a018e53",
@@ -1801,41 +411,59 @@
       ],
       "reliability": "reported",
       "sourceTier": "recognized",
-      "qualityScore": 83.1
+      "qualityScore": 88.7
     },
     {
-      "id": "gdelt-cd3b39f8986b2eca2c42c369",
-      "title": "Ligue 2 : Reims renoue avec la victoire à Rodez et se rapproche du podium !",
-      "summary": "Publication référencée chez onzemondial.com. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.onzemondial.com/ligue-2/ligue-2-reims-renoue-avec-la-victoire-a-rodez-et-se-rapproche-du-podium-1013890",
-      "imageURL": "https://static.onzemondial.com/8/2026/12/photo_article/1013890/412258/1200-L-ligue-2-reims-renoue-avec-la-victoire-rodez-et-se-rapproche-du-podium.jpg",
-      "publishedAt": "2026-12-07T22:41:11.000Z",
+      "id": "gdelt-2bd0744a79af5f94037b5127",
+      "title": "Youth League : le RC Lens valide son billet pour la phase finale",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a4012421431905816077-youth-league-le-rc-lens-valide-son-billet-pour-la-phase-finale",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo786895-1920x1080.jpg",
+      "publishedAt": "2026-12-09T14:48:56.000Z",
       "category": "news",
       "source": {
-        "id": "onzemondial.com",
-        "name": "onzemondial.com",
-        "websiteURL": "https://onzemondial.com"
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
       },
       "teams": [
-        "reims",
-        "rodez"
+        "lens"
       ],
       "topics": [
-        "reims",
-        "rodez",
-        "ligue-2"
+        "lens"
       ],
       "reliability": "reported",
       "sourceTier": "recognized",
-      "qualityScore": 83
+      "qualityScore": 88.6
     },
     {
-      "id": "gdelt-6120c602159f70ef23cf7be9",
-      "title": "Reims s’impose à Rodez et reprend sa marche en avant en Ligue 2",
+      "id": "gdelt-f777345a78f4a4fbcc166321",
+      "title": "Droits TV : après l'arrêt de Ligue1+, qui pour diffuser la Ligue 3 la saison prochaine ?",
       "summary": "Publication référencée chez foot-national.com. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.foot-national.com/actus/reims-simpose-a-rodez-et-reprend-sa-marche-en-avant-en-ligue-2-968178",
-      "imageURL": "https://media.foot-national.com/18/2026/12/photo_article/968178/393392/1200-L-reims-simpose-rodez-et-reprend-sa-marche-en-avant-en-ligue-2.jpg",
-      "publishedAt": "2026-12-07T22:37:41.000Z",
+      "url": "https://www.foot-national.com/actus/droits-tv-apres-larret-de-ligue1-qui-pour-diffuser-la-ligue-3-la-saison-prochaine-968399",
+      "imageURL": "https://media.foot-national.com/18/2026/12/photo_article/968399/393448/1200-L-droits-tv-aprs-l-arrt-de-ligue1plus-qui-pour-diffuser-la-ligue-3-la-saison-prochaine.jpg",
+      "publishedAt": "2026-12-09T14:17:00.000Z",
+      "category": "news",
+      "source": {
+        "id": "foot-national.com",
+        "name": "foot-national.com",
+        "websiteURL": "https://foot-national.com"
+      },
+      "teams": [],
+      "topics": [
+        "ligue-3"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 88.4
+    },
+    {
+      "id": "gdelt-aba4cb514263be32366162fe",
+      "title": "Étranger : Leny Yoro éloigné des terrains jusqu'à la mi-janvier avec Manchester United ?",
+      "summary": "Publication référencée chez foot-national.com. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.foot-national.com/equipe-de-france/etranger-leny-yoro-eloigne-des-terrains-jusqua-la-mi-janvier-avec-manchester-united-968408",
+      "imageURL": "https://media.foot-national.com/18/2026/12/photo_article/968408/393450/1200-L-tranger-leny-yoro-loign-des-terrains-jusqu-la-mi-janvier-avec-manchester-united.jpg",
+      "publishedAt": "2026-12-09T14:16:00.000Z",
       "category": "news",
       "source": {
         "id": "foot-national.com",
@@ -1843,17 +471,14 @@
         "websiteURL": "https://foot-national.com"
       },
       "teams": [
-        "reims",
-        "rodez"
+        "man-united"
       ],
       "topics": [
-        "reims",
-        "rodez",
-        "ligue-2"
+        "man-united"
       ],
       "reliability": "reported",
       "sourceTier": "recognized",
-      "qualityScore": 83
+      "qualityScore": 88.4
     },
     {
       "id": "gdelt-7c0022044cafbae4b6365432",
@@ -1879,26 +504,56 @@
       ],
       "reliability": "reported",
       "sourceTier": "recognized",
-      "qualityScore": 82.9
+      "qualityScore": 88.4
     },
     {
-      "id": "gdelt-894b3620fecbfbdf7b3cf1f2",
-      "title": "La nouvelle déroute du Bayern enflamme les réseaux",
+      "id": "gdelt-e31ba879f984185f65ab1ef5",
+      "title": "Un ancien espoir de l’AC Milan meurt poignardé",
       "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a967256006022456646-la-nouvelle-deroute-du-bayern-enflamme-les-reseaux",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine515097-1920x1080.jpg",
-      "publishedAt": "2026-12-08T22:01:57.000Z",
+      "url": "https://www.footmercato.net/a8426935057251227935-un-ancien-espoir-de-lac-milan-meurt-poignarde",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/ibpremiumthree577399-1920x1080.jpg",
+      "publishedAt": "2026-12-09T13:53:33.000Z",
       "category": "news",
       "source": {
         "id": "footmercato.net",
         "name": "footmercato.net",
         "websiteURL": "https://footmercato.net"
       },
-      "teams": [],
-      "topics": [],
+      "teams": [
+        "ac-milan"
+      ],
+      "topics": [
+        "ac-milan"
+      ],
       "reliability": "reported",
       "sourceTier": "recognized",
-      "qualityScore": 82.7
+      "qualityScore": 88.2
+    },
+    {
+      "id": "gdelt-e85c952f92ecc27669309867",
+      "title": "Ligue des Champions : le Slavia surprend le Bayern, le FC Barcelone vient à bout de Manchester City",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a7369255778454448366-ligue-des-champions-le-slavia-surprend-le-bayern-le-barca-vient-a-bout-de-manchester-city",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/barca-6b1876158a917.jpg",
+      "publishedAt": "2026-12-08T22:01:45.000Z",
+      "category": "news",
+      "source": {
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
+      },
+      "teams": [
+        "barcelona",
+        "man-city"
+      ],
+      "topics": [
+        "barcelona",
+        "man-city",
+        "champions-league"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 88.2
     },
     {
       "id": "gdelt-4c6b945307918244f7f11263",
@@ -1925,15 +580,15 @@
       ],
       "reliability": "reported",
       "sourceTier": "recognized",
-      "qualityScore": 82.7
+      "qualityScore": 88.2
     },
     {
-      "id": "gdelt-65d4e7e15be4a404b8d73fa1",
-      "title": "OM-Nice : un des auteurs de la vidéo raciste est sorti du tribunal en se cachant",
+      "id": "gdelt-5ecbf1ef560f32d2f2d4fece",
+      "title": "Ligue des Champions : le PSG arrache un nul miraculeux face à Aston Villa",
       "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a3054619214963082111-om-nice-un-des-auteurs-de-la-video-raciste-est-sorti-du-tribunal-en-se-cachant",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/om-supporters.jpg",
-      "publishedAt": "2026-12-08T14:03:00.000Z",
+      "url": "https://www.footmercato.net/a2900234197642308111-ligue-des-champions-le-psg-arrache-un-nul-miraculeux-face-a-aston-villa",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine514831-1920x1080.jpg",
+      "publishedAt": "2026-12-08T21:51:53.000Z",
       "category": "news",
       "source": {
         "id": "footmercato.net",
@@ -1941,46 +596,26 @@
         "websiteURL": "https://footmercato.net"
       },
       "teams": [
-        "nice"
+        "psg",
+        "aston-villa"
       ],
       "topics": [
-        "nice"
+        "psg",
+        "aston-villa",
+        "champions-league"
       ],
       "reliability": "reported",
       "sourceTier": "recognized",
-      "qualityScore": 82.7
+      "qualityScore": 88.2
     },
     {
-      "id": "gdelt-15d4e9acf76242483c283385",
-      "title": "« Je n’ai que des amis métissés » : la réponse surréaliste de l’auteur de la vidéo raciste lors d’OM-Nice",
+      "id": "gdelt-eef347c19ab2b975aded4b0e",
+      "title": "Real Madrid : le car des joueurs percute un mur à Londres",
       "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a6520045405862213833-je-nai-que-des-amis-metisses-la-reponse-surrealiste-de-lauteur-de-la-video-raciste-lors-dom-nice",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo825790-1920x1080.jpg",
-      "publishedAt": "2026-12-08T13:55:11.000Z",
+      "url": "https://www.footmercato.net/a4146939088146097360-real-madrid-le-car-des-joueurs-percute-un-mur-a-londres",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine294686.jpg",
+      "publishedAt": "2026-12-09T13:32:00.000Z",
       "category": "news",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [
-        "nice"
-      ],
-      "topics": [
-        "nice"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 82.6
-    },
-    {
-      "id": "gdelt-8838fc7702a8837a2c3e6ef2",
-      "title": "Le Real Madrid est prêt à sacrifier une star pour Michael Olise !",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a5441508471629733193-le-real-madrid-est-pret-a-sacrifier-vinicius-jr-pour-michael-olise",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/michael-olise-2627-6b0142cbc770f.jpg",
-      "publishedAt": "2026-12-08T07:49:16.000Z",
-      "category": "transfers",
       "source": {
         "id": "footmercato.net",
         "name": "footmercato.net",
@@ -1994,15 +629,15 @@
       ],
       "reliability": "reported",
       "sourceTier": "recognized",
-      "qualityScore": 82.6
+      "qualityScore": 88
     },
     {
-      "id": "gdelt-b6bfbf4975f80461b836c645",
-      "title": "OM-Nice : la sanction est tombée pour les deux auteurs de la vidéo raciste",
+      "id": "gdelt-8dbc9112af25ee4dc4c8406c",
+      "title": "PSG : ça commence à faire beaucoup pour Maghnes Akliouche !",
       "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a185938620828549744-om-nice-la-sanction-est-tombee-pour-lun-des-auteurs-de-la-video-raciste",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/orange-velodrome.jpg",
-      "publishedAt": "2026-12-08T13:36:24.000Z",
+      "url": "https://www.footmercato.net/a2743286442337406628-psg-ca-commence-a-faire-beaucoup-pour-maghnes-akliouche",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour828453-1920x1080.jpg",
+      "publishedAt": "2026-12-09T13:32:00.000Z",
       "category": "news",
       "source": {
         "id": "footmercato.net",
@@ -2010,63 +645,150 @@
         "websiteURL": "https://footmercato.net"
       },
       "teams": [
-        "nice"
+        "psg"
       ],
       "topics": [
-        "nice"
+        "psg"
       ],
       "reliability": "reported",
       "sourceTier": "recognized",
-      "qualityScore": 82.5
+      "qualityScore": 88
     },
     {
-      "id": "gdelt-b77c896da835f2723ab8c17f",
-      "title": "Ligue 2 : Le Stade de Reims se relance sur la pelouse du Rodez AF et se rapproche du podium !",
-      "summary": "Publication référencée chez madeinfoot.ouest-france.fr. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-2-le-stade-de-reims-se-relance-sur-la-pelouse-du-rodez-af-et-se-rapproche-du-podium-548341.html",
-      "imageURL": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/zoom/l1-20240204170924-5620.jpg",
-      "publishedAt": "2026-12-07T21:41:00.000Z",
+      "id": "gdelt-36004d8250718dca9e9bebf7",
+      "title": "Le Bayern Munich fait tomber l'Allemagne de très haut",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a3222157869960305403-le-bayern-munich-fait-tomber-lallemagne-de-tres-haut",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosten245562-1920x1080.jpg",
+      "publishedAt": "2026-12-09T13:32:00.000Z",
       "category": "news",
       "source": {
-        "id": "madeinfoot.ouest-france.fr",
-        "name": "madeinfoot.ouest-france.fr",
-        "websiteURL": "https://madeinfoot.ouest-france.fr"
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
       },
       "teams": [
-        "reims",
-        "rodez"
+        "bayern"
       ],
       "topics": [
-        "reims",
-        "rodez",
-        "ligue-2"
+        "bayern"
       ],
       "reliability": "reported",
       "sourceTier": "recognized",
-      "qualityScore": 82.5
+      "qualityScore": 88
     },
     {
-      "id": "gdelt-af944e41c2b18ff5b05b4976",
-      "title": "Mercato Nice : L'OGC Nice annonce une signature (officiel)",
-      "summary": "Publication référencée chez madeinfoot.ouest-france.fr. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-nice-l-ogc-nice-annonce-une-signature-officiel-548329.html",
-      "imageURL": "https://madeinfoot.ouest-france.fr/photos/buzz/2022/zoom/-20220630152213-8113.jpg",
-      "publishedAt": "2026-12-07T19:45:00.000Z",
-      "category": "transfers",
+      "id": "gdelt-9a4a3678099a2a4033983686",
+      "title": "Bayern Munich : Max Eberl tire un trait sur le top 8",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a2160575651467685610-bayern-munich-max-eberl-tire-un-trait-sur-le-top-8",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/max-eberl-2627-2.jpg",
+      "publishedAt": "2026-12-09T13:32:00.000Z",
+      "category": "news",
       "source": {
-        "id": "madeinfoot.ouest-france.fr",
-        "name": "madeinfoot.ouest-france.fr",
-        "websiteURL": "https://madeinfoot.ouest-france.fr"
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
       },
       "teams": [
-        "nice"
+        "bayern"
       ],
       "topics": [
-        "nice"
+        "bayern"
       ],
-      "reliability": "confirmed",
+      "reliability": "reported",
       "sourceTier": "recognized",
-      "qualityScore": 82.5
+      "qualityScore": 88
+    },
+    {
+      "id": "gdelt-0966806f1f736d3b14894b05",
+      "title": "Barça : Fermín López s'explique sur sa célébration polémique",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a4720976590675677159-barca-fermin-lopez-sexplique-sur-sa-celebration-polemique",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/fermin-2526.jpg",
+      "publishedAt": "2026-12-09T13:32:00.000Z",
+      "category": "news",
+      "source": {
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
+      },
+      "teams": [
+        "barcelona"
+      ],
+      "topics": [
+        "barcelona"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 88
+    },
+    {
+      "id": "gdelt-153052eb080c961554533a4b",
+      "title": "Deux stars de Chelsea virés d'un hôtel par la police, la célébration polémique de Fermin Lopez embrase l'Espagne",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a9039712345286951971-deux-stars-de-chelsea-vires-dun-hotel-par-la-police-la-celebration-polemique-de-fermin-lopez-embrase-lespagne",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/photo-rvp-6b191e8873459.jpg",
+      "publishedAt": "2026-12-09T13:32:00.000Z",
+      "category": "news",
+      "source": {
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
+      },
+      "teams": [
+        "chelsea"
+      ],
+      "topics": [
+        "chelsea"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 88
+    },
+    {
+      "id": "gdelt-6eb2fed8e1862f23f096da42",
+      "title": "Manchester United : un consortium saoudien envisage de racheter le club",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a449812577030633833-manchester-united-un-consortium-saoudien-envisage-de-racheter-le-club",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/jim-ratcliffe-2425-67bc8e2b0627d.jpg",
+      "publishedAt": "2026-12-09T13:32:00.000Z",
+      "category": "news",
+      "source": {
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
+      },
+      "teams": [
+        "man-united"
+      ],
+      "topics": [
+        "man-united"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 88
+    },
+    {
+      "id": "gdelt-08f93d36f92572228822bdf2",
+      "title": "Il faudra payer un supplément pour accéder à la Ligue 1 sur beIN",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a3550705579731005857-il-faudra-payer-un-supplement-pour-acceder-a-la-ligue-1-sur-bein",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/beinsport.jpg",
+      "publishedAt": "2026-12-09T13:32:00.000Z",
+      "category": "news",
+      "source": {
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
+      },
+      "teams": [],
+      "topics": [
+        "ligue-1"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 88
     },
     {
       "id": "gdelt-4cad99104cb01eb9a2283fd7",
@@ -2087,244 +809,15 @@
       ],
       "reliability": "confirmed",
       "sourceTier": "recognized",
-      "qualityScore": 82.3
+      "qualityScore": 87.9
     },
     {
-      "id": "gdelt-38ab67427e760710abd5f9b2",
-      "title": "Inter Milan : ça se bouscule pour la pépite algérienne Mahdi Maghlout",
+      "id": "gdelt-71c25f92ccf8a2ee4b252163",
+      "title": "Droits TV Ligue 1 : le grand retour de beIN Sports ne fait pas que des heureux",
       "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a1376918693728791209-inter-milan-ca-se-bouscule-pour-la-pepite-algerienne-mahdi-maghlout",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/maghlout.jpg",
-      "publishedAt": "2026-12-08T12:47:14.000Z",
-      "category": "news",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [
-        "inter"
-      ],
-      "topics": [
-        "inter"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 82.1
-    },
-    {
-      "id": "gdelt-f0a1bcf1df0b02ec96cfb31e",
-      "title": "Bundesliga : la comparaison dingue entre un promu et le salaire d’Harry Kane",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a911757537803695123-bundesliga-la-comparaison-dingue-entre-un-promu-et-le-salaire-dharry-kane",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/harry-kane-2627-3.jpg",
-      "publishedAt": "2026-12-08T12:30:00.000Z",
-      "category": "news",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [],
-      "topics": [
-        "bundesliga"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 81.9
-    },
-    {
-      "id": "gdelt-518fdaa114aa1cffc08f9ec3",
-      "title": "Aston Villa–PSG (1–1) : Pacho égalise à la 89e",
-      "summary": "Publication référencée chez libnanews.com. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://libnanews.com/aston-villa-psg-willian-pacho-arrache-le-nul-a-birmingham/",
-      "imageURL": "https://libnanews.com/wp-content/uploads/2026/12/birmingham-villa-park-16-mars-2013-archive.png",
-      "publishedAt": "2026-12-09T02:01:00.000Z",
-      "category": "news",
-      "source": {
-        "id": "libnanews.com",
-        "name": "libnanews.com",
-        "websiteURL": "https://libnanews.com"
-      },
-      "teams": [
-        "psg",
-        "aston-villa"
-      ],
-      "topics": [
-        "psg",
-        "aston-villa"
-      ],
-      "reliability": "reported",
-      "sourceTier": "other",
-      "qualityScore": 81.7
-    },
-    {
-      "id": "gdelt-31ec811eb6fea30cb0844eb3",
-      "title": "Droits TV : le président de l’OM affiche sa déception après l’attribution à beIN Sports",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a4391259838361089927-droits-tv-le-president-de-lom-affiche-sa-deception-apres-lattribution-a-bein-sports",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/stephane.jpg",
-      "publishedAt": "2026-12-08T19:40:00.000Z",
-      "category": "news",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [],
-      "topics": [],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 81.5
-    },
-    {
-      "id": "gdelt-a7c96c2b1eb25773af846483",
-      "title": "Ligue des champions : Pape Guèye débloque Villarreal dans un match spectaculaire",
-      "summary": "Publication référencée chez leral.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.leral.net/Ligue-des-champions-Pape-Gueye-debloque-Villarreal-dans-un-match-spectaculaire_a412691.html",
-      "imageURL": "https://www.leral.net/photo/art/grande/98928845-69094102.jpg?v=1796763220",
-      "publishedAt": "2026-12-09T01:31:00.000Z",
-      "category": "news",
-      "source": {
-        "id": "leral.net",
-        "name": "leral.net",
-        "websiteURL": "https://leral.net"
-      },
-      "teams": [
-        "villarreal"
-      ],
-      "topics": [
-        "villarreal",
-        "champions-league"
-      ],
-      "reliability": "reported",
-      "sourceTier": "other",
-      "qualityScore": 81.4
-    },
-    {
-      "id": "gdelt-6fc76ac09bb759f27644efc4",
-      "title": "PSG : Ousmane Dembélé à gauche, Senny Mayulu préféré à Ferran Torres : les dernières tendances sur la compo de départ du PSG face à Aston Villa",
-      "summary": "Publication référencée chez madeinfoot.ouest-france.fr. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://madeinfoot.ouest-france.fr/infos/article-psg-ousmane-dembele-a-gauche-senny-mayulu-prefere-a-ferran-torres-les-dernieres-tendances-sur-la-compo-de-depart-du-psg-face-a-aston-villa-548339.html",
-      "imageURL": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/zoom/ldc-20250416100905-3422.jpg",
-      "publishedAt": "2026-12-07T21:24:00.000Z",
-      "category": "transfers",
-      "source": {
-        "id": "madeinfoot.ouest-france.fr",
-        "name": "madeinfoot.ouest-france.fr",
-        "websiteURL": "https://madeinfoot.ouest-france.fr"
-      },
-      "teams": [
-        "psg",
-        "aston-villa"
-      ],
-      "topics": [
-        "psg",
-        "aston-villa"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 81.4
-    },
-    {
-      "id": "gdelt-3d6720f00ce9a5fcd0ac795f",
-      "title": "Mercato PSG : Avant Aston Villa - PSG, Luis Enrique revient sur les circonstances du départ d'Ibrahim Mbaye chez les Villans",
-      "summary": "Publication référencée chez madeinfoot.ouest-france.fr. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-avant-aston-villa-psg-luis-enrique-revient-sur-les-circonstances-du-depart-d-ibrahim-mbaye-chez-les-villans-548333.html",
-      "imageURL": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/zoom/l1-20260805081754-6607.jpg",
-      "publishedAt": "2026-12-07T20:38:00.000Z",
-      "category": "transfers",
-      "source": {
-        "id": "madeinfoot.ouest-france.fr",
-        "name": "madeinfoot.ouest-france.fr",
-        "websiteURL": "https://madeinfoot.ouest-france.fr"
-      },
-      "teams": [
-        "psg",
-        "aston-villa"
-      ],
-      "topics": [
-        "psg",
-        "aston-villa"
-      ],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 81
-    },
-    {
-      "id": "gdelt-0ddee7221632b935c487ee29",
-      "title": "LIGUE 2 (Mise à jour) MOB - JSMB cet après-midi à 15h00 - Le derby de la survie !",
-      "summary": "Publication référencée chez depechedekabylie.com. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.depechedekabylie.com/le-derby-de-la-survie/",
-      "imageURL": "https://www.depechedekabylie.com/wp-content/uploads/2020/01/mob-jsmb.jpg",
-      "publishedAt": "2026-12-09T00:32:00.000Z",
-      "category": "news",
-      "source": {
-        "id": "depechedekabylie.com",
-        "name": "depechedekabylie.com",
-        "websiteURL": "https://depechedekabylie.com"
-      },
-      "teams": [
-        "derby"
-      ],
-      "topics": [
-        "derby",
-        "ligue-2"
-      ],
-      "reliability": "reported",
-      "sourceTier": "other",
-      "qualityScore": 80.9
-    },
-    {
-      "id": "gdelt-9609824bf76b5d9f10fde7f6",
-      "title": "Ligue des champions: le Slavia Prague inflige 5 buts au Bayern Munich",
-      "summary": "Publication référencée chez lessentiel.lu. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.lessentiel.lu/fr/story/ligue-des-champions-le-bayern-prend-l-eau-a-domicile-le-psg-evite-la-defaite-103681854",
-      "imageURL": "https://image.lessentiel.lu/2026/12/08/b80abfae-c8cd-4a9e-a83e-93cc6ec6a6e4.jpg?auto=format%2Ccompress%2Cenhance&fit=max&rect=0%2C0%2C6000%2C3375&s=ea25345a4a3cf545ea4ce92f56fb679a",
-      "publishedAt": "2026-12-09T00:31:00.000Z",
-      "category": "news",
-      "source": {
-        "id": "lessentiel.lu",
-        "name": "lessentiel.lu",
-        "websiteURL": "https://lessentiel.lu"
-      },
-      "teams": [
-        "bayern"
-      ],
-      "topics": [
-        "bayern",
-        "champions-league"
-      ],
-      "reliability": "reported",
-      "sourceTier": "other",
-      "qualityScore": 80.9
-    },
-    {
-      "id": "gdelt-1f90c5ac67b07a4444336ef0",
-      "title": "OL : fin d’année pour Alejandro Gomes Rodriguez",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a5643300978575224461-ol-fin-dannee-pour-alejandro-gomes-rodriguez",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/agr.jpg",
-      "publishedAt": "2026-12-08T18:13:35.000Z",
-      "category": "news",
-      "source": {
-        "id": "footmercato.net",
-        "name": "footmercato.net",
-        "websiteURL": "https://footmercato.net"
-      },
-      "teams": [],
-      "topics": [],
-      "reliability": "reported",
-      "sourceTier": "recognized",
-      "qualityScore": 80.8
-    },
-    {
-      "id": "gdelt-d8bc93c53c47c109c443341a",
-      "title": "Droits TV : beIN Sports fait un gros effort pour récupérer la Ligue 1",
-      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a3163758190164365397-droits-tv-bein-sports-fait-un-gros-effort-pour-recuperer-la-ligue-1",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecial834427.jpg",
-      "publishedAt": "2026-12-08T10:00:19.000Z",
+      "url": "https://www.footmercato.net/a4439955860558693615-droits-tv-ligue-1-le-grand-retour-de-bein-sports-ne-fait-pas-que-des-heureux",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/beinsport.jpg",
+      "publishedAt": "2026-12-09T08:34:31.000Z",
       "category": "news",
       "source": {
         "id": "footmercato.net",
@@ -2337,15 +830,93 @@
       ],
       "reliability": "reported",
       "sourceTier": "recognized",
-      "qualityScore": 80.7
+      "qualityScore": 85.5
     },
     {
-      "id": "gdelt-d45708c4bf677e725953d11f",
-      "title": "OM-Nice : Jérôme Rothen et Christophe Dugarry s’insurgent après la vidéo raciste",
+      "id": "gdelt-90fe026630eef49cb9793c23",
+      "title": "Dani Alves acquitté d'un viol à Barcelone : le Tribunal suprême confirme l'annulation de la condamnation de l'ancien défenseur du Barça et du PSG",
+      "summary": "Publication référencée chez lindependant.fr. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.lindependant.fr/2026/12/09/dani-alves-acquitte-dun-viol-a-barcelone-le-tribunal-supreme-confirme-lannulation-de-la-condamnation-de-lancien-defenseur-du-barca-et-du-psg-13694149.php",
+      "imageURL": "https://images.lindependant.fr/api/v1/images/view/6b19534368fa8ec83004c3e0/hd/image.jpg?v=1",
+      "publishedAt": "2026-12-09T14:02:00.000Z",
+      "category": "news",
+      "source": {
+        "id": "lindependant.fr",
+        "name": "lindependant.fr",
+        "websiteURL": "https://lindependant.fr"
+      },
+      "teams": [
+        "psg",
+        "barcelona"
+      ],
+      "topics": [
+        "psg",
+        "barcelona",
+        "switzerland"
+      ],
+      "reliability": "reported",
+      "sourceTier": "other",
+      "qualityScore": 85.2
+    },
+    {
+      "id": "gdelt-a5edd56a845869ebfefb764b",
+      "title": "Ligue 1 : OM - OGC Nice : les explications lunaires de Patrick Vallauri après sa condamnation pour propos racistes",
+      "summary": "Publication référencée chez madeinfoot.ouest-france.fr. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-om-ogc-nice-les-explications-lunaires-de-patrick-vallauri-apres-sa-condamnation-pour-propos-racistes-548400.html",
+      "imageURL": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/zoom/l1-20230331143959-3077.jpg",
+      "publishedAt": "2026-12-08T15:50:00.000Z",
+      "category": "news",
+      "source": {
+        "id": "madeinfoot.ouest-france.fr",
+        "name": "madeinfoot.ouest-france.fr",
+        "websiteURL": "https://madeinfoot.ouest-france.fr"
+      },
+      "teams": [
+        "nice"
+      ],
+      "topics": [
+        "nice",
+        "ligue-1",
+        "switzerland"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 85.1
+    },
+    {
+      "id": "gdelt-9fea75fcf1bbc07e9a0bcbff",
+      "title": "Paris FC : Un cadre du PFC est très incertain pour le derby face au PSG",
+      "summary": "Publication référencée chez madeinfoot.ouest-france.fr. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://madeinfoot.ouest-france.fr/infos/article-paris-fc-un-cadre-du-pfc-est-tres-incertain-pour-le-derby-face-au-psg-548398.html",
+      "imageURL": "https://madeinfoot.ouest-france.fr/photos/ligue-2/2024/zoom/l2-20241012202250-8864.jpg",
+      "publishedAt": "2026-12-08T15:25:00.000Z",
+      "category": "news",
+      "source": {
+        "id": "madeinfoot.ouest-france.fr",
+        "name": "madeinfoot.ouest-france.fr",
+        "websiteURL": "https://madeinfoot.ouest-france.fr"
+      },
+      "teams": [
+        "psg",
+        "paris-fc",
+        "derby"
+      ],
+      "topics": [
+        "psg",
+        "paris-fc",
+        "derby"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 84.9
+    },
+    {
+      "id": "gdelt-c2a26a1465bacc37746a3f2a",
+      "title": "PSG : Luis Enrique a fait des choix que personne n’a compris",
       "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a5229894339180068051-om-nice-jerome-rothen-et-christophe-dugarry-explosent-apres-la-video-raciste",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/roro.jpg",
-      "publishedAt": "2026-12-08T09:38:07.000Z",
+      "url": "https://www.footmercato.net/a2816164207872813548-psg-luis-enrique-a-fait-des-choix-que-personne-na-compris",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/luis-enrique-6b07639652964.jpg",
+      "publishedAt": "2026-12-09T07:10:00.000Z",
       "category": "news",
       "source": {
         "id": "footmercato.net",
@@ -2353,22 +924,1253 @@
         "websiteURL": "https://footmercato.net"
       },
       "teams": [
+        "psg"
+      ],
+      "topics": [
+        "psg"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 84.8
+    },
+    {
+      "id": "gdelt-b91992012470fe40aa9fbca2",
+      "title": "Real Madrid, Mourinho : « Mbappé et le staff médical… »",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a416574297284638956-real-madrid-mourinho-mbappe-et-le-staff-medical",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/kylian-mbappe-2627-7.jpg",
+      "publishedAt": "2026-12-09T06:58:00.000Z",
+      "category": "news",
+      "source": {
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
+      },
+      "teams": [
+        "real-madrid"
+      ],
+      "topics": [
+        "real-madrid"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 84.7
+    },
+    {
+      "id": "gdelt-81962973b1e1c19195d24481",
+      "title": "Ligue des Champions : le Bayern Munich hallucine après son humiliation contre le Slavia Prague",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a7505584936038389418-ligue-des-champions-le-bayern-vit-tres-mal-son-humiliation-contre-le-slavia-prague",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosten244254.jpg",
+      "publishedAt": "2026-12-08T22:59:28.000Z",
+      "category": "news",
+      "source": {
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
+      },
+      "teams": [
+        "bayern"
+      ],
+      "topics": [
+        "bayern",
+        "champions-league"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 84.7
+    },
+    {
+      "id": "gdelt-99943b3cea79a2b8597dd24d",
+      "title": "« Si tu n’es pas capable de faire 4-5 passes consécutives…» : Luis Enrique explique la mauvaise prestation du PSG",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a6797217711473173018-si-tu-nes-pas-capable-de-faire-4-5-passes-consecutives-luis-enrique-explique-la-mauvaise-prestation-du-psg",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/luis-enrique3.jpg",
+      "publishedAt": "2026-12-08T22:37:03.000Z",
+      "category": "news",
+      "source": {
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
+      },
+      "teams": [
+        "psg",
+        "saint-etienne"
+      ],
+      "topics": [
+        "psg",
+        "saint-etienne"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 84.5
+    },
+    {
+      "id": "gdelt-881aa65e4bd755c3b711fc70",
+      "title": "beIN Sports annonce l’acquisition des droits de la Ligue 1 jusqu’en 2032",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a6674358148827926290-bein-sports-annonce-lacquisition-des-droits-de-la-ligue-1-jusquen-2032",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/beinsport.jpg",
+      "publishedAt": "2026-12-08T18:30:05.000Z",
+      "category": "news",
+      "source": {
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
+      },
+      "teams": [],
+      "topics": [
+        "ligue-1"
+      ],
+      "reliability": "confirmed",
+      "sourceTier": "recognized",
+      "qualityScore": 84.5
+    },
+    {
+      "id": "gdelt-0f3d8e1d4c507c19420efd38",
+      "title": "Carlos Vicens confirme que l’OL veut des recrues hivernales",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a1048218544680308355-carlos-vicens-confirme-que-lol-veut-des-recrues-hivernales",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine393824-1920x1080.jpg",
+      "publishedAt": "2026-12-09T14:19:45.000Z",
+      "category": "news",
+      "source": {
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
+      },
+      "teams": [],
+      "topics": [],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 84.4
+    },
+    {
+      "id": "gdelt-b44881cbd72f57865a88dae1",
+      "title": "OL : touché à une cuisse, Alejandro Gomes Rodriguez ne rejouera plus avec les Gones en 2026",
+      "summary": "Publication référencée chez foot-national.com. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.foot-national.com/actus/ol-touche-a-une-cuisse-alejandro-gomes-rodriguez-ne-rejouera-plus-avec-les-gones-en-2026-968358",
+      "imageURL": "https://media.foot-national.com/18/2026/12/photo_article/968358/393436/1200-L-ol-touch-une-cuisse-alejandro-gomes-rodriguez-ne-rejouera-plus-avec-les-gones-en-2026.jpg",
+      "publishedAt": "2026-12-09T14:17:00.000Z",
+      "category": "news",
+      "source": {
+        "id": "foot-national.com",
+        "name": "foot-national.com",
+        "websiteURL": "https://foot-national.com"
+      },
+      "teams": [],
+      "topics": [],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 84.4
+    },
+    {
+      "id": "gdelt-02eb8fbb8fa4e96e5f51c706",
+      "title": "OM : L'Olympique de Marseille annonce une signature importante ! (officiel)",
+      "summary": "Publication référencée chez madeinfoot.ouest-france.fr. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://madeinfoot.ouest-france.fr/infos/article-om-l-olympique-de-marseille-annonce-une-signature-importante-officiel-548527.html",
+      "imageURL": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/zoom/l1-20260414114235-8117.jpg",
+      "publishedAt": "2026-12-09T12:23:00.000Z",
+      "category": "transfers",
+      "source": {
+        "id": "madeinfoot.ouest-france.fr",
+        "name": "madeinfoot.ouest-france.fr",
+        "websiteURL": "https://madeinfoot.ouest-france.fr"
+      },
+      "teams": [
+        "om"
+      ],
+      "topics": [
+        "om"
+      ],
+      "reliability": "confirmed",
+      "sourceTier": "recognized",
+      "qualityScore": 84.4
+    },
+    {
+      "id": "gdelt-7abfbd788a5c079bd1291129",
+      "title": "«Vous avez demandé à ChatGPT ?» : la blague de Davide Ancelotti sur la Ligue des Champions",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a5594467831820577002-vous-avez-demande-a-chatgpt-la-blague-de-davide-ancelotti-sur-la-ligue-des-champions",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/davide-ancelotti-2526-6a1d5a4a2d7eb.jpg",
+      "publishedAt": "2026-12-09T06:24:00.000Z",
+      "category": "news",
+      "source": {
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
+      },
+      "teams": [],
+      "topics": [
+        "champions-league"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 84.4
+    },
+    {
+      "id": "gdelt-39feba8b3be1dfc88f1057cf",
+      "title": "Ligue des Champions : le classement de la 6e journée après les matchs de mardi",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a2975924202024974142-ligue-des-champions-le-classement-de-la-6e-journee-apres-les-matchs-de-mardi",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine515097-1920x1080.jpg",
+      "publishedAt": "2026-12-08T22:12:14.000Z",
+      "category": "news",
+      "source": {
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
+      },
+      "teams": [
+        "saint-etienne"
+      ],
+      "topics": [
+        "saint-etienne",
+        "champions-league"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 84.3
+    },
+    {
+      "id": "gdelt-6785eb1c513f3dd3f3c304c1",
+      "title": "Mercato – Manchester United tâte le terrain au Paris FC pour Lassine Sinayoko",
+      "summary": "Publication référencée chez topmercato.com. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.topmercato.com/2161170-mercato-manchester-united-lassine-sinayoko-transfert-paris-fc/",
+      "imageURL": "https://www.topmercato.com/thumbor/GuVGiVkY5ew4wveWoSrUSjrI_WI=/1200x630/smart/filters:format(webp)/https%3A%2F%2Fmedia.topmercato.com%2Fmain%2F2026%2F12%2FSinayoko-Manchester-United-2.jpg",
+      "publishedAt": "2026-12-09T14:02:00.000Z",
+      "category": "transfers",
+      "source": {
+        "id": "topmercato.com",
+        "name": "topmercato.com",
+        "websiteURL": "https://topmercato.com"
+      },
+      "teams": [
+        "man-united",
+        "paris-fc"
+      ],
+      "topics": [
+        "man-united",
+        "paris-fc"
+      ],
+      "reliability": "reported",
+      "sourceTier": "other",
+      "qualityScore": 84.2
+    },
+    {
+      "id": "gdelt-591f4b8fff96822f5f0b727f",
+      "title": "Mercato Monaco : le rebondissement qui envoie Lamine Camara tout droit à Liverpool",
+      "summary": "Publication référencée chez topmercato.com. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.topmercato.com/2161249-mercato-monaco-le-rebondissement-qui-envoie-lamine-camara-tout-droit-a-liverpool/",
+      "imageURL": "https://www.topmercato.com/thumbor/-kORmnedoepilpO6cWFmeh-SIyY=/1200x630/smart/filters:format(webp)/https%3A%2F%2Fmedia.topmercato.com%2Fmain%2F2026%2F12%2FLamine-Camara.jpg",
+      "publishedAt": "2026-12-09T14:02:00.000Z",
+      "category": "transfers",
+      "source": {
+        "id": "topmercato.com",
+        "name": "topmercato.com",
+        "websiteURL": "https://topmercato.com"
+      },
+      "teams": [
+        "monaco",
+        "liverpool"
+      ],
+      "topics": [
+        "monaco",
+        "liverpool"
+      ],
+      "reliability": "reported",
+      "sourceTier": "other",
+      "qualityScore": 84.2
+    },
+    {
+      "id": "gdelt-f437a419cbf3ceb1c0988622",
+      "title": "Aston Villa-PSG : les notes du match",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a7531852091759330779-aston-villa-psg-les-notes-du-match",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/aston-villa-psg.jpg",
+      "publishedAt": "2026-12-08T22:00:52.000Z",
+      "category": "news",
+      "source": {
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
+      },
+      "teams": [
+        "psg",
+        "aston-villa"
+      ],
+      "topics": [
+        "psg",
+        "aston-villa"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 84.2
+    },
+    {
+      "id": "gdelt-77cf3d01fa8b5a70bb20b1a1",
+      "title": "OFFICIEL : Declan Rice prolonge à Arsenal !",
+      "summary": "Publication référencée chez onzemondial.com. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.onzemondial.com/transferts/officiel-declan-rice-prolonge-a-arsenal-1013945",
+      "imageURL": "https://static.onzemondial.com/8/2026/12/photo_article/1013945/412273/1200-L-officiel-declan-rice-prolonge-arsenal.jpg",
+      "publishedAt": "2026-12-08T11:54:39.000Z",
+      "category": "transfers",
+      "source": {
+        "id": "onzemondial.com",
+        "name": "onzemondial.com",
+        "websiteURL": "https://onzemondial.com"
+      },
+      "teams": [
+        "arsenal"
+      ],
+      "topics": [
+        "arsenal"
+      ],
+      "reliability": "confirmed",
+      "sourceTier": "recognized",
+      "qualityScore": 84.2
+    },
+    {
+      "id": "gdelt-29339137537b44de170b8b8b",
+      "title": "Mercato OM : Stéphane Richard répond à Bruno Genesio",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a8433269111998465553-mercato-om-stephane-richard-repond-a-bruno-genesio",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/stephane-richard-69d8cedef34fa.jpg",
+      "publishedAt": "2026-12-09T07:45:00.000Z",
+      "category": "transfers",
+      "source": {
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
+      },
+      "teams": [],
+      "topics": [],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 84.1
+    },
+    {
+      "id": "gdelt-ce5d49e82a129a980d3e94a7",
+      "title": "Mercato PSG : L'entraîneur de l'Athletic Bilbao refroidit le PSG dans le dossier Nico Williams !",
+      "summary": "Publication référencée chez madeinfoot.ouest-france.fr. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-l-entraineur-de-l-athletic-bilbao-refroidit-le-psg-dans-le-dossier-nico-williams-548401.html",
+      "imageURL": "https://madeinfoot.ouest-france.fr/photos/liga/2026/zoom/liga-20261201111415-9960.jpg",
+      "publishedAt": "2026-12-08T15:50:00.000Z",
+      "category": "transfers",
+      "source": {
+        "id": "madeinfoot.ouest-france.fr",
+        "name": "madeinfoot.ouest-france.fr",
+        "websiteURL": "https://madeinfoot.ouest-france.fr"
+      },
+      "teams": [
+        "psg",
+        "athletic-bilbao"
+      ],
+      "topics": [
+        "psg",
+        "athletic-bilbao"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 84.1
+    },
+    {
+      "id": "gdelt-0380b032fb72be1f6eb648f7",
+      "title": "Arsenal : Mikel Arteta se livre à cœur ouvert sur la terrible désillusion vécue face au PSG en finale de la Ligue des Champions",
+      "summary": "Publication référencée chez madeinfoot.ouest-france.fr. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://madeinfoot.ouest-france.fr/infos/article-arsenal-mikel-arteta-se-livre-a-coeur-ouvert-sur-la-terrible-desillusion-vecue-face-au-psg-en-finale-de-la-ligue-des-champions-548536.html",
+      "imageURL": "https://madeinfoot.ouest-france.fr/photos/premier-league/2025/zoom/pl-20250424085507-7004.jpg",
+      "publishedAt": "2026-12-09T13:28:00.000Z",
+      "category": "news",
+      "source": {
+        "id": "madeinfoot.ouest-france.fr",
+        "name": "madeinfoot.ouest-france.fr",
+        "websiteURL": "https://madeinfoot.ouest-france.fr"
+      },
+      "teams": [
+        "psg",
+        "arsenal"
+      ],
+      "topics": [
+        "psg",
+        "arsenal",
+        "champions-league"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 84
+    },
+    {
+      "id": "gdelt-5510184a92ec14304a51232f",
+      "title": "Dominic Thiem explique son improbable reconversion dans le football",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a7382285641056584069-dominic-thiem-explique-son-improbable-reconversion-dans-le-football",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldtwo960803.jpg",
+      "publishedAt": "2026-12-09T13:19:48.000Z",
+      "category": "news",
+      "source": {
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
+      },
+      "teams": [],
+      "topics": [],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 83.9
+    },
+    {
+      "id": "gdelt-2838203c46c17b011d9d9f3e",
+      "title": "Ligue des Champions : le but de Leon Goretzka, qui s’amuse avec la défense du PSG",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a8040741639867228065-ligue-des-champions-le-but-de-leon-goretzka-qui-samuse-avec-la-defense-du-psg",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/leon-goretzka-2627-3.jpg",
+      "publishedAt": "2026-12-08T20:49:37.000Z",
+      "category": "news",
+      "source": {
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
+      },
+      "teams": [
+        "psg"
+      ],
+      "topics": [
+        "psg",
+        "champions-league"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 83.6
+    },
+    {
+      "id": "gdelt-997e2a67fb0414d90ba14d90",
+      "title": "OGC Nice : Le club se sépare des deux auteurs de la vidéo raciste tournée au Vélodrome (officiel)",
+      "summary": "Publication référencée chez madeinfoot.ouest-france.fr. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://madeinfoot.ouest-france.fr/infos/article-ogc-nice-le-club-se-separe-des-deux-auteurs-de-la-video-raciste-tournee-au-velodrome-officiel-548371.html",
+      "imageURL": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/zoom/l1-20250731220651-3310.jpg",
+      "publishedAt": "2026-12-08T10:28:00.000Z",
+      "category": "transfers",
+      "source": {
+        "id": "madeinfoot.ouest-france.fr",
+        "name": "madeinfoot.ouest-france.fr",
+        "websiteURL": "https://madeinfoot.ouest-france.fr"
+      },
+      "teams": [
         "nice"
       ],
       "topics": [
         "nice"
+      ],
+      "reliability": "confirmed",
+      "sourceTier": "recognized",
+      "qualityScore": 83.5
+    },
+    {
+      "id": "gdelt-4843fe1e189809396b0c86e9",
+      "title": "L’équipe de France U17 (génération U18) qualifiée pour les 1/2 finale de la Coupe du Monde U17 2026, Mathis Chambon titulaire",
+      "summary": "Publication référencée chez allezpaillade.com. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.allezpaillade.com/formation/lequipe-de-france-u17-generation-u18-qualifiee-pour-les-1-2-finale-de-la-coupe-du-monde-u17-2026-mathis-chambon-titulaire/",
+      "imageURL": "https://www.allezpaillade.com/wp-content/uploads/2026/05/B2BD6970-CA5A-4BC6-A8B5-95E3F33D8F94-380x370.jpeg",
+      "publishedAt": "2026-12-08T20:00:00.000Z",
+      "category": "news",
+      "source": {
+        "id": "allezpaillade.com",
+        "name": "allezpaillade.com",
+        "websiteURL": "https://allezpaillade.com"
+      },
+      "teams": [],
+      "topics": [
+        "world-cup",
+        "france"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 83.2
+    },
+    {
+      "id": "gdelt-6720d647212f7e82bd33e9e6",
+      "title": "Ligue des Champions : Pape Gueye sauve Villarreal contre Sabah, grosse opération pour Viking",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a1099453370450057514-ligue-des-champions-pape-gueye-sauve-villarreal-contre-sabah-grosse-operation-pour-viking",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine496513-1920x1080.jpg",
+      "publishedAt": "2026-12-08T19:41:23.000Z",
+      "category": "news",
+      "source": {
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
+      },
+      "teams": [
+        "villarreal"
+      ],
+      "topics": [
+        "villarreal",
+        "champions-league"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 83.1
+    },
+    {
+      "id": "gdelt-3b52a2978711adced86e3d43",
+      "title": "FC Barcelone-Manchester City : les compositions officielles",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a1691840885688093169-fc-barcelone-manchester-city-les-compositions-officielles",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/manchester-city-2627-2.jpg",
+      "publishedAt": "2026-12-08T18:49:29.000Z",
+      "category": "news",
+      "source": {
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
+      },
+      "teams": [
+        "barcelona",
+        "man-city"
+      ],
+      "topics": [
+        "barcelona",
+        "man-city"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 82.6
+    },
+    {
+      "id": "gdelt-e6bad6ea0419797e51e835d9",
+      "title": "Aston Villa - PSG : les compositions officielles",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a3863275561598040858-aston-villa-psg-les-compositions-officielles",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/luis-enrique-69f1289a1239b.jpg",
+      "publishedAt": "2026-12-08T18:49:03.000Z",
+      "category": "news",
+      "source": {
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
+      },
+      "teams": [
+        "psg",
+        "aston-villa"
+      ],
+      "topics": [
+        "psg",
+        "aston-villa"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 82.6
+    },
+    {
+      "id": "gdelt-8ebed6d24febf21753922c39",
+      "title": "FC Barcelone-Manchester City : les compositions probables de ce choc de la 6ème journée de Ligue des champions",
+      "summary": "Publication référencée chez onzemondial.com. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.onzemondial.com/ligue-des-champions/fc-barcelone-manchester-city-les-compositions-probables-de-ce-choc-de-la-6eme-journee-de-ligue-des-champions-1013811",
+      "imageURL": "https://static.onzemondial.com/8/2026/12/photo_article/1013811/412236/1200-L-fc-barcelone-manchester-city-les-compositions-probables-de-ce-choc-de-la-6me-journe-de-ligue-des-champions.jpg",
+      "publishedAt": "2026-12-08T10:45:00.000Z",
+      "category": "news",
+      "source": {
+        "id": "onzemondial.com",
+        "name": "onzemondial.com",
+        "websiteURL": "https://onzemondial.com"
+      },
+      "teams": [
+        "barcelona",
+        "man-city"
+      ],
+      "topics": [
+        "barcelona",
+        "man-city",
+        "champions-league"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 82.6
+    },
+    {
+      "id": "gdelt-aa022ab79694317459c7b12e",
+      "title": "La DNCG rétrograde Le Havre en Ligue 2 à titre conservatoire !",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a7184099509187437079-la-dncg-retrograde-le-havre-a-titre-conservatoire",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/le-havre-athletic-club-v-paris-fc-ligue-1-mcdonald-s-2025-2.jpg",
+      "publishedAt": "2026-12-08T18:18:01.000Z",
+      "category": "news",
+      "source": {
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
+      },
+      "teams": [
+        "le-havre"
+      ],
+      "topics": [
+        "le-havre",
+        "ligue-2"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 82.4
+    },
+    {
+      "id": "gdelt-ef110feef947297c94dafb5b",
+      "title": "Meilleur que le PSG et l’ensemble de la Ligue 2 : Amiens et sa défense de fer retrouvent les sommets",
+      "summary": "Publication référencée chez foot-national.com. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.foot-national.com/actus/meilleur-que-le-psg-et-lensemble-de-la-ligue-2-amiens-et-sa-defense-de-fer-retrouvent-les-sommets-968116",
+      "imageURL": "https://media.foot-national.com/18/2026/12/photo_article/968116/393375/1200-L-meilleur-que-le-psg-et-lensemble-de-la-ligue-2-amiens-et-sa-dfense-de-fer-retrouvent-les-sommets.jpg",
+      "publishedAt": "2026-12-08T10:00:00.000Z",
+      "category": "news",
+      "source": {
+        "id": "foot-national.com",
+        "name": "foot-national.com",
+        "websiteURL": "https://foot-national.com"
+      },
+      "teams": [
+        "psg",
+        "amiens"
+      ],
+      "topics": [
+        "psg",
+        "amiens",
+        "ligue-2"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 82.2
+    },
+    {
+      "id": "gdelt-1149b1df765278b38b6b3fc8",
+      "title": "Stuttgart-Lille : les compositions probables de ce rendez-vous décisif de la 6ème journée de Ligue des champions",
+      "summary": "Publication référencée chez onzemondial.com. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.onzemondial.com/ligue-des-champions/stuttgart-lille-les-compositions-probables-de-ce-rendez-vous-decisif-de-la-6eme-journee-de-ligue-des-champions-1013822",
+      "imageURL": "https://static.onzemondial.com/8/2026/12/photo_article/1013822/412239/1200-L-stuttgart-lille-les-compositions-probables-de-ce-rendez-vous-dcisif-de-la-6me-journe-de-ligue-des-champions.jpg",
+      "publishedAt": "2026-12-09T09:45:00.000Z",
+      "category": "news",
+      "source": {
+        "id": "onzemondial.com",
+        "name": "onzemondial.com",
+        "websiteURL": "https://onzemondial.com"
+      },
+      "teams": [
+        "lille",
+        "stuttgart"
+      ],
+      "topics": [
+        "lille",
+        "stuttgart",
+        "champions-league"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 82.1
+    },
+    {
+      "id": "gdelt-f950bb82c75008bc7b5ff22c",
+      "title": "Arsenal-Real Madrid : les compositions probables de cette alléchante affiche de la 6ème journée de Ligue des champions",
+      "summary": "Publication référencée chez onzemondial.com. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.onzemondial.com/ligue-des-champions/arsenal-real-madrid-les-compositions-probables-de-cette-allechante-affiche-de-la-6eme-journee-de-ligue-des-champions-1013840",
+      "imageURL": "https://static.onzemondial.com/8/2026/12/photo_article/1013840/412243/1200-L-arsenal-real-madrid-les-compositions-probables-de-cette-allchante-affiche-de-la-6me-journe-de-ligue-des-champions.jpg",
+      "publishedAt": "2026-12-09T09:15:00.000Z",
+      "category": "news",
+      "source": {
+        "id": "onzemondial.com",
+        "name": "onzemondial.com",
+        "websiteURL": "https://onzemondial.com"
+      },
+      "teams": [
+        "real-madrid",
+        "arsenal"
+      ],
+      "topics": [
+        "real-madrid",
+        "arsenal",
+        "champions-league"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 81.8
+    },
+    {
+      "id": "gdelt-ccf892d963874e012d513daa",
+      "title": "VfB Stuttgart : Bilel El Khanouss avant le match face au LOSC : \"C'est nous contre tous\"",
+      "summary": "Publication référencée chez madeinfoot.ouest-france.fr. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://madeinfoot.ouest-france.fr/infos/article-vfb-stuttgart-bilel-el-khanouss-avant-le-match-face-au-losc-c-est-nous-contre-tous-548404.html",
+      "imageURL": "https://s2.dmcdn.net/v/hd0Yo1h62kle7Nmyx/x480",
+      "publishedAt": "2026-12-08T16:30:00.000Z",
+      "category": "news",
+      "source": {
+        "id": "madeinfoot.ouest-france.fr",
+        "name": "madeinfoot.ouest-france.fr",
+        "websiteURL": "https://madeinfoot.ouest-france.fr"
+      },
+      "teams": [
+        "lille",
+        "stuttgart"
+      ],
+      "topics": [
+        "lille",
+        "stuttgart"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 81.5
+    },
+    {
+      "id": "gdelt-1c95be91701a08ad1e2dfca0",
+      "title": "Vaisseau spatial de combat, chasseur furtif, robot soldat... À la découverte de l'arsenal militaire du futur de la Chine",
+      "summary": "Publication référencée chez tf1info.fr. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.tf1info.fr/high-tech/reportage-vaisseau-spatial-de-combat-chasseur-furtif-robot-soldat-a-la-decouverte-de-l-arsenal-militaire-du-futur-de-la-chine-2480771.html",
+      "imageURL": "https://photos.tf1info.fr/images/1280/720/vaisseau-combat-chine-cap-jta-bc2346-0@1x.jpeg?overlayImage=bG9nby10ZjFpbmZvLWRlZmF1bHQucG5n&overlayWidth=18&overlayGravity=northwest&s=78c802",
+      "publishedAt": "2026-12-09T14:02:00.000Z",
+      "category": "news",
+      "source": {
+        "id": "tf1info.fr",
+        "name": "tf1info.fr",
+        "websiteURL": "https://tf1info.fr"
+      },
+      "teams": [
+        "arsenal",
+        "saint-etienne"
+      ],
+      "topics": [
+        "arsenal",
+        "saint-etienne"
+      ],
+      "reliability": "reported",
+      "sourceTier": "other",
+      "qualityScore": 81.2
+    },
+    {
+      "id": "gdelt-bbd18473979a5ab51440d55b",
+      "title": "Youth League : le PSG arrache un nul spectaculaire à Aston Villa",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a6657433919664644557-youth-league-le-psg-arrache-un-nul-spectaculaire-a-aston-villa",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/real-madrid-v-paris-saint-germain-uefa-youth-league-2025-2-2.jpg",
+      "publishedAt": "2026-12-08T15:57:31.000Z",
+      "category": "news",
+      "source": {
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
+      },
+      "teams": [
+        "psg",
+        "aston-villa"
+      ],
+      "topics": [
+        "psg",
+        "aston-villa"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 81.2
+    },
+    {
+      "id": "gdelt-6bac36b2737f3ee53cedb418",
+      "title": "Paris FC : \"On est les petits frères de personne\", Lassine Sinayoko veut faire tomber le PSG au Parc",
+      "summary": "Publication référencée chez foot-national.com. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.foot-national.com/actus/paris-fc-on-est-les-petits-freres-de-personne-lassine-sinayoko-veut-faire-tomber-le-psg-au-parc-968425",
+      "imageURL": "https://media.foot-national.com/18/2026/12/photo_article/968425/393454/1200-L-paris-fc-on-est-les-petits-frres-de-personne-lassine-sinayoko-veut-faire-tomber-le-psg-au-parc.jpg",
+      "publishedAt": "2026-12-09T15:28:00.000Z",
+      "category": "news",
+      "source": {
+        "id": "foot-national.com",
+        "name": "foot-national.com",
+        "websiteURL": "https://foot-national.com"
+      },
+      "teams": [
+        "psg",
+        "paris-fc"
+      ],
+      "topics": [
+        "psg",
+        "paris-fc"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 81
+    },
+    {
+      "id": "gdelt-b32f2fa508d9ed65ccee19bd",
+      "title": "L’Athletic Bilbao climatise définitivement le PSG pour Nico Williams",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a3155438292750255035-athletic-bilbao-edin-terzic-climatise-definitivement-le-psg-pour-nico-williams",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/epaliveeight716478-1920x1080.jpg",
+      "publishedAt": "2026-12-08T15:30:31.000Z",
+      "category": "news",
+      "source": {
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
+      },
+      "teams": [
+        "psg",
+        "athletic-bilbao"
+      ],
+      "topics": [
+        "psg",
+        "athletic-bilbao"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 81
+    },
+    {
+      "id": "gdelt-47c7aa9fbe54714c737ee136",
+      "title": "FC Barcelone : Raphinha se mesure à Erling Haaland",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a1708481865774299400-fc-barcelone-raphinha-se-mesure-a-erling-haaland",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine496370-1920x1080.jpg",
+      "publishedAt": "2026-12-08T23:25:42.000Z",
+      "category": "news",
+      "source": {
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
+      },
+      "teams": [
+        "barcelona"
+      ],
+      "topics": [
+        "barcelona"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 80.9
+    },
+    {
+      "id": "gdelt-2a56fd77311e8f39952625f1",
+      "title": "JT Foot Mercato : le PSG est fixé pour une de ses priorités",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a2750022887783487470-jt-foot-mercato-le-psg-est-fixe-pour-une-de-ses-priorites",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/nico-williams.jpg",
+      "publishedAt": "2026-12-08T17:21:21.000Z",
+      "category": "transfers",
+      "source": {
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
+      },
+      "teams": [
+        "psg"
+      ],
+      "topics": [
+        "psg"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 80.9
+    },
+    {
+      "id": "gdelt-fcf572eea57bffbf01876d93",
+      "title": "Ligue 1 : OM - OGC Nice : la DTA sort du silence sur le but victorieux et controversé de Pierre-Emile Højbjerg",
+      "summary": "Publication référencée chez madeinfoot.ouest-france.fr. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-om-ogc-nice-la-dta-sort-du-silence-sur-le-but-victorieux-et-controverse-de-pierre-emile-hojbjerg-548397.html",
+      "imageURL": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/zoom/l1-20261207093340-2313.jpg",
+      "publishedAt": "2026-12-08T15:24:00.000Z",
+      "category": "news",
+      "source": {
+        "id": "madeinfoot.ouest-france.fr",
+        "name": "madeinfoot.ouest-france.fr",
+        "websiteURL": "https://madeinfoot.ouest-france.fr"
+      },
+      "teams": [
+        "nice"
+      ],
+      "topics": [
+        "nice",
+        "ligue-1"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 80.9
+    },
+    {
+      "id": "gdelt-74013f456f0e3f28ec45378e",
+      "title": "«Peut-être qu’on va gagner la Ligue des Champions», le Français Ange N’Guessan se lâche après la victoire face au Bayern",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a3996562958700915775-peut-etre-quon-va-gagner-la-ligue-des-champions-le-francais-ange-nguessan-se-lache-apres-la-victoire-face-au-bayern",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/ange-nguessan.jpg",
+      "publishedAt": "2026-12-08T23:07:22.000Z",
+      "category": "news",
+      "source": {
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
+      },
+      "teams": [],
+      "topics": [
+        "champions-league"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 80.8
+    },
+    {
+      "id": "gdelt-7da3365921988e0123b14857",
+      "title": "Real Madrid : Le club madrilène annonce une nouvelle totalement inattendue concernant Florentino Pérez",
+      "summary": "Publication référencée chez madeinfoot.ouest-france.fr. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-le-club-madrilene-annonce-une-nouvelle-totalement-inattendue-concernant-florentino-perez-548380.html",
+      "imageURL": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/zoom/l1-20250425222924-9019.jpg",
+      "publishedAt": "2026-12-08T11:14:00.000Z",
+      "category": "news",
+      "source": {
+        "id": "madeinfoot.ouest-france.fr",
+        "name": "madeinfoot.ouest-france.fr",
+        "websiteURL": "https://madeinfoot.ouest-france.fr"
+      },
+      "teams": [
+        "real-madrid"
+      ],
+      "topics": [
+        "real-madrid"
+      ],
+      "reliability": "confirmed",
+      "sourceTier": "recognized",
+      "qualityScore": 80.8
+    },
+    {
+      "id": "gdelt-0d7bdce083c4fee54e9fd0cd",
+      "title": "Le Real Madrid fait une annonce surprenante sur Florentino Perez",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a7551366227190542818-le-real-madrid-fait-une-annonce-surprenante-sur-florentino-perez",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/florentino-perez-2023.jpg",
+      "publishedAt": "2026-12-08T11:06:16.000Z",
+      "category": "news",
+      "source": {
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
+      },
+      "teams": [
+        "real-madrid"
+      ],
+      "topics": [
+        "real-madrid"
+      ],
+      "reliability": "confirmed",
+      "sourceTier": "recognized",
+      "qualityScore": 80.8
+    },
+    {
+      "id": "gdelt-9a28e720d87ca8cef12e4715",
+      "title": "Mercato : Christian Eriksen met un terme à sa carrière ! (officiel)",
+      "summary": "Publication référencée chez madeinfoot.ouest-france.fr. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-christian-eriksen-met-un-terme-a-sa-carriere-officiel-548530.html",
+      "imageURL": "https://madeinfoot.ouest-france.fr/photos/premier-league/2022/zoom/pl-20220226222355-7168.jpg",
+      "publishedAt": "2026-12-09T12:59:00.000Z",
+      "category": "transfers",
+      "source": {
+        "id": "madeinfoot.ouest-france.fr",
+        "name": "madeinfoot.ouest-france.fr",
+        "websiteURL": "https://madeinfoot.ouest-france.fr"
+      },
+      "teams": [],
+      "topics": [],
+      "reliability": "confirmed",
+      "sourceTier": "recognized",
+      "qualityScore": 80.7
+    },
+    {
+      "id": "gdelt-9e4c532cdb809238954d5372",
+      "title": "Les U17N du MHSC remportent le derby face aux U17N de l’AS Béziers Foot",
+      "summary": "Publication référencée chez allezpaillade.com. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.allezpaillade.com/formation/les-u17n-du-mhsc-remportent-le-derby-face-aux-u17n-de-las-beziers-foot/",
+      "imageURL": "https://www.allezpaillade.com/wp-content/uploads/2026/08/u17n-formation-380x370.png",
+      "publishedAt": "2026-12-08T23:00:00.000Z",
+      "category": "news",
+      "source": {
+        "id": "allezpaillade.com",
+        "name": "allezpaillade.com",
+        "websiteURL": "https://allezpaillade.com"
+      },
+      "teams": [
+        "derby"
+      ],
+      "topics": [
+        "derby"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 80.7
+    },
+    {
+      "id": "gdelt-0c25bb52d44d9acc837753e5",
+      "title": "« Nous étions la meilleure équipe aujourd’hui » : Goretzka rage après le match nul contre le PSG",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a2449376194726893221-nous-etions-la-meilleure-equipe-aujourdhui-goretzka-rage-apres-le-match-nul-contre-le-psg",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/leon-goretzka-2627-3.jpg",
+      "publishedAt": "2026-12-08T22:52:49.000Z",
+      "category": "news",
+      "source": {
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
+      },
+      "teams": [
+        "psg"
+      ],
+      "topics": [
+        "psg"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 80.7
+    },
+    {
+      "id": "gdelt-34e2d9a24d0274e368ee2a1c",
+      "title": "Arsenal-Real Madrid : Kylian Mbappé présent, le groupe de Mourinho est tombé !",
+      "summary": "Publication référencée chez onzemondial.com. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.onzemondial.com/ligue-des-champions/arsenal-real-madrid-kylian-mbappe-present-le-groupe-de-mourinho-est-tombe-1014027",
+      "imageURL": "https://static.onzemondial.com/8/2026/12/photo_article/1014027/412290/1200-L-arsenal-real-madrid-kylian-mbapp-prsent-le-groupe-de-mourinho-est-tomb.jpg",
+      "publishedAt": "2026-12-08T14:59:14.000Z",
+      "category": "news",
+      "source": {
+        "id": "onzemondial.com",
+        "name": "onzemondial.com",
+        "websiteURL": "https://onzemondial.com"
+      },
+      "teams": [
+        "real-madrid",
+        "arsenal"
+      ],
+      "topics": [
+        "real-madrid",
+        "arsenal"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 80.7
+    },
+    {
+      "id": "gdelt-6da9da34532ff87b3b929d51",
+      "title": "Stuttgart-LOSC : où et quand voir le déplacement des Dogues en Ligue des Champions ?",
+      "summary": "Publication référencée chez foot-national.com. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.foot-national.com/ligue-des-champions/stuttgart-losc-ou-et-quand-voir-le-deplacement-des-dogues-en-ligue-des-champions-968300",
+      "imageURL": "https://media.foot-national.com/18/2026/12/photo_article/968300/393422/1200-L-stuttgart-losc-o-et-quand-voir-le-dplacement-des-dogues-en-ligue-des-champions.jpg",
+      "publishedAt": "2026-12-09T06:44:26.000Z",
+      "category": "news",
+      "source": {
+        "id": "foot-national.com",
+        "name": "foot-national.com",
+        "websiteURL": "https://foot-national.com"
+      },
+      "teams": [
+        "lille",
+        "stuttgart"
+      ],
+      "topics": [
+        "lille",
+        "stuttgart",
+        "champions-league"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 80.6
+    },
+    {
+      "id": "gdelt-88607f9631cce5473f7104f1",
+      "title": "Barça : la performance dingue de Flick en Ligue des champions, record battu",
+      "summary": "Publication référencée chez onzemondial.com. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.onzemondial.com/ligue-des-champions/barca-la-performance-dingue-de-flick-en-ligue-des-champions-record-battu-1014206",
+      "imageURL": "https://static.onzemondial.com/8/2026/12/photo_article/1014206/412338/1200-L-bara-la-performance-dingue-de-flick-en-ligue-des-champions-record-battu.jpg",
+      "publishedAt": "2026-12-09T14:28:00.000Z",
+      "category": "news",
+      "source": {
+        "id": "onzemondial.com",
+        "name": "onzemondial.com",
+        "websiteURL": "https://onzemondial.com"
+      },
+      "teams": [
+        "barcelona"
+      ],
+      "topics": [
+        "barcelona",
+        "champions-league"
       ],
       "reliability": "reported",
       "sourceTier": "recognized",
       "qualityScore": 80.5
     },
     {
-      "id": "gdelt-458316351df28c39f466dd25",
-      "title": "Arsenal : Declan Rice va prolonger avec un salaire complètement fou",
+      "id": "gdelt-c2c6f606ca71c5aba46bb0b0",
+      "title": "Dortmund-Inter Milan : chaîne TV, streaming… À quelle heure et où suivre cette alléchante affiche de Ligue des champions entre deux prétendants au top 8 ?",
+      "summary": "Publication référencée chez onzemondial.com. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.onzemondial.com/ligue-des-champions/dortmund-inter-milan-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-cette-allechante-affiche-de-ligue-des-champions-entre-deux-pretendants-au-top-8-1012833",
+      "imageURL": "https://static.onzemondial.com/8/2026/12/photo_article/1012833/411999/1200-L-dortmund-inter-milan-chane-tv-streaming-quelle-heure-et-o-suivre-cette-allchante-affiche-de-ligue-des-champions-entre-deux-prtendants-au-top-8.jpg",
+      "publishedAt": "2026-12-09T06:30:00.000Z",
+      "category": "news",
+      "source": {
+        "id": "onzemondial.com",
+        "name": "onzemondial.com",
+        "websiteURL": "https://onzemondial.com"
+      },
+      "teams": [
+        "dortmund",
+        "inter"
+      ],
+      "topics": [
+        "dortmund",
+        "inter",
+        "champions-league"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 80.5
+    },
+    {
+      "id": "gdelt-fb7cb15efc506695053944aa",
+      "title": "PSG : Bertrand Latour s’en prend à Luis Enrique",
       "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
-      "url": "https://www.footmercato.net/a8473678561951681400-arsenal-declan-rice-va-prolonger-avec-un-salaire-completement-fou",
-      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/declan-rice-2627-6afbee36dc10e.jpg",
-      "publishedAt": "2026-12-08T09:12:06.000Z",
+      "url": "https://www.footmercato.net/a6569647362807026558-psg-bertrand-latour-sen-prend-a-luis-enrique",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/enrique-6ad8d14d5a14d.jpg",
+      "publishedAt": "2026-12-08T22:28:03.000Z",
+      "category": "news",
+      "source": {
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
+      },
+      "teams": [
+        "psg"
+      ],
+      "topics": [
+        "psg"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 80.5
+    },
+    {
+      "id": "gdelt-28b7bb3d414efdcc505e67b5",
+      "title": "Mercato Rennes : Un ancien visage bien connu du club tient la corde pour remplacer Arnaud Pouille",
+      "summary": "Publication référencée chez madeinfoot.ouest-france.fr. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-rennes-un-ancien-visage-bien-connu-du-club-tient-la-corde-pour-remplacer-arnaud-pouille-548407.html",
+      "imageURL": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/zoom/l1-20261202094618-8940.jpg",
+      "publishedAt": "2026-12-08T16:30:00.000Z",
+      "category": "transfers",
+      "source": {
+        "id": "madeinfoot.ouest-france.fr",
+        "name": "madeinfoot.ouest-france.fr",
+        "websiteURL": "https://madeinfoot.ouest-france.fr"
+      },
+      "teams": [
+        "rennes"
+      ],
+      "topics": [
+        "rennes"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 80.5
+    },
+    {
+      "id": "gdelt-32de572550922445448bb5e8",
+      "title": "Real Madrid : Kylian Mbappé apte pour l'affiche de LDC face à Arsenal ? Le groupe de José Mourinho vient de tomber !",
+      "summary": "Publication référencée chez madeinfoot.ouest-france.fr. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-kylian-mbappe-apte-pour-l-affiche-de-ldc-face-a-arsenal-le-groupe-de-jose-mourinho-vient-de-tomber-548395.html",
+      "imageURL": "https://madeinfoot.ouest-france.fr/photos/buzz/2026/zoom/buzz-20261007093220-6386.jpg",
+      "publishedAt": "2026-12-08T14:34:00.000Z",
+      "category": "news",
+      "source": {
+        "id": "madeinfoot.ouest-france.fr",
+        "name": "madeinfoot.ouest-france.fr",
+        "websiteURL": "https://madeinfoot.ouest-france.fr"
+      },
+      "teams": [
+        "real-madrid",
+        "arsenal"
+      ],
+      "topics": [
+        "real-madrid",
+        "arsenal"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 80.5
+    },
+    {
+      "id": "gdelt-7e622658dd0ed33f7a3b211c",
+      "title": "Dahmani infranchissable à Nantes, Imrane Camara aux commandes : les Talents Foot-National de la 14e journée du groupe C du Championnat U19 National",
+      "summary": "Publication référencée chez foot-national.com. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.foot-national.com/actus/dahmani-infranchissable-a-nantes-imrane-camara-aux-commandes-les-talents-foot-national-de-la-14e-journee-du-groupe-c-du-championnat-u19-national-968225",
+      "imageURL": "https://media.foot-national.com/18/2026/12/photo_article/968225/393403/1200-L-dahmani-infranchissable-nantes-imrane-camara-aux-commandes-les-talents-foot-national-de-la-14e-journe-du-groupe-c-du-championnat-u19-national.jpg",
+      "publishedAt": "2026-12-08T14:28:00.000Z",
+      "category": "news",
+      "source": {
+        "id": "foot-national.com",
+        "name": "foot-national.com",
+        "websiteURL": "https://foot-national.com"
+      },
+      "teams": [
+        "nantes"
+      ],
+      "topics": [
+        "nantes",
+        "switzerland"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 80.5
+    },
+    {
+      "id": "gdelt-56393d1e11f32fa35951032a",
+      "title": "FC Barcelone-Manchester City : chaîne TV, streaming… À quelle heure et où suivre ce choc de la 6ème journée de Ligue des champions ?",
+      "summary": "Publication référencée chez onzemondial.com. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.onzemondial.com/ligue-des-champions/fc-barcelone-manchester-city-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-choc-de-la-6eme-journee-de-ligue-des-champions-1012742",
+      "imageURL": "https://static.onzemondial.com/8/2026/12/photo_article/1012742/411976/1200-L-fc-barcelone-manchester-city-chane-tv-streaming-quelle-heure-et-o-suivre-ce-choc-de-la-6me-journe-de-ligue-des-champions.jpg",
+      "publishedAt": "2026-12-08T06:30:00.000Z",
+      "category": "news",
+      "source": {
+        "id": "onzemondial.com",
+        "name": "onzemondial.com",
+        "websiteURL": "https://onzemondial.com"
+      },
+      "teams": [
+        "barcelona",
+        "man-city"
+      ],
+      "topics": [
+        "barcelona",
+        "man-city",
+        "champions-league"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 80.5
+    },
+    {
+      "id": "gdelt-456045ec256a8dd2cad4947e",
+      "title": "Real Madrid : le groupe contre Arsenal avec Mbappé et Konaté",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a7035321034950332871-real-madrid-le-groupe-contre-arsenal-avec-mbappe-et-konate",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/diomandembappe.jpg",
+      "publishedAt": "2026-12-08T14:22:26.000Z",
+      "category": "news",
+      "source": {
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
+      },
+      "teams": [
+        "real-madrid",
+        "arsenal"
+      ],
+      "topics": [
+        "real-madrid",
+        "arsenal"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 80.4
+    },
+    {
+      "id": "gdelt-87acfbd8ecf2d251f5d5e17e",
+      "title": "Arsenal annonce la prolongation de Declan Rice",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a4176677617721196745-arsenal-annonce-la-prolongation-de-declan-rice",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/declan-rice-2627.jpg",
+      "publishedAt": "2026-12-08T10:20:03.000Z",
       "category": "news",
       "source": {
         "id": "footmercato.net",
@@ -2381,11 +2183,202 @@
       "topics": [
         "arsenal"
       ],
+      "reliability": "confirmed",
+      "sourceTier": "recognized",
+      "qualityScore": 80.4
+    },
+    {
+      "id": "gdelt-b3a81a641489fd0dc0521d52",
+      "title": "Arsenal-Real Madrid : chaîne TV, streaming… À quelle heure et où suivre ce choc entre deux prétendants au titre en Ligue des champions ?",
+      "summary": "Publication référencée chez onzemondial.com. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.onzemondial.com/ligue-des-champions/arsenal-real-madrid-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-choc-entre-deux-pretendants-au-titre-en-ligue-des-champions-1012821",
+      "imageURL": "https://static.onzemondial.com/8/2026/12/photo_article/1012821/411996/1200-L-arsenal-real-madrid-chane-tv-streaming-quelle-heure-et-o-suivre-ce-choc-entre-deux-prtendants-au-titre-en-ligue-des-champions.jpg",
+      "publishedAt": "2026-12-09T06:10:00.000Z",
+      "category": "news",
+      "source": {
+        "id": "onzemondial.com",
+        "name": "onzemondial.com",
+        "websiteURL": "https://onzemondial.com"
+      },
+      "teams": [
+        "real-madrid",
+        "arsenal"
+      ],
+      "topics": [
+        "real-madrid",
+        "arsenal",
+        "champions-league"
+      ],
       "reliability": "reported",
       "sourceTier": "recognized",
       "qualityScore": 80.3
+    },
+    {
+      "id": "gdelt-327b837b74b360c7466044b9",
+      "title": "PSG : Safonov ne se prononce pas sur le duel avec Mbaye",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a4436045041359281995-psg-safonov-ne-se-prononce-pas-sur-le-duel-avec-mbaye",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/epaliveeight731887.jpg",
+      "publishedAt": "2026-12-08T22:09:04.000Z",
+      "category": "news",
+      "source": {
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
+      },
+      "teams": [
+        "psg"
+      ],
+      "topics": [
+        "psg"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 80.3
+    },
+    {
+      "id": "gdelt-906fda478ee48012d0f2726e",
+      "title": "Aston Villa : que valent les débuts de la révélation de la Coupe du Monde 2026 Johan Manzambi ?",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a1915143802578124978-aston-villa-que-valent-les-debuts-de-la-revelation-de-la-coupe-du-monde-2026-johan-manzambi",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/johan-manzambi-2627-6ad73a13e1e51.jpg",
+      "publishedAt": "2026-12-08T14:14:22.000Z",
+      "category": "news",
+      "source": {
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
+      },
+      "teams": [
+        "aston-villa"
+      ],
+      "topics": [
+        "aston-villa",
+        "world-cup"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 80.3
+    },
+    {
+      "id": "gdelt-d101549a8c1f00641de36c4f",
+      "title": "Mercato OM : l'AS Roma dans le viseur de l'UEFA, le deal Balerdi en danger ?",
+      "summary": "Publication référencée chez topmercato.com. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.topmercato.com/2161239-mercato-om-las-roma-dans-le-viseur-de-luefa-balerdi-en-danger/",
+      "imageURL": "https://www.topmercato.com/thumbor/n-SVolJZSQVSnkSQE9v3KQE6DYM=/1200x630/smart/filters:format(webp)/https%3A%2F%2Fmedia.topmercato.com%2Fmain%2F2026%2F11%2FNS-Photo-Badge-Email-TopMerc-France-2026-11-17T084251.306.jpg",
+      "publishedAt": "2026-12-09T14:01:00.000Z",
+      "category": "transfers",
+      "source": {
+        "id": "topmercato.com",
+        "name": "topmercato.com",
+        "websiteURL": "https://topmercato.com"
+      },
+      "teams": [
+        "roma"
+      ],
+      "topics": [
+        "roma"
+      ],
+      "reliability": "reported",
+      "sourceTier": "other",
+      "qualityScore": 80.2
+    },
+    {
+      "id": "gdelt-fd2f73650bccd11772af4137",
+      "title": "Manchester United : Pochettino dévoile sa discussion avec Alex Ferguson sur le mercato d'hiver",
+      "summary": "Publication référencée chez topmercato.com. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.topmercato.com/2161238-manchester-united-pochettino-devoile-sa-discussion-avec-alex-ferguson-sur-le-mercato-dhiver/",
+      "imageURL": "https://www.topmercato.com/thumbor/UTqouxKLaJcO9D86g_PI6CaMVRg=/1200x630/smart/filters:format(webp)/https%3A%2F%2Fmedia.topmercato.com%2Fmain%2F2026%2F12%2FNS-2-Photo-Frame-Email-TopMerc-France-1.jpg",
+      "publishedAt": "2026-12-09T14:01:00.000Z",
+      "category": "transfers",
+      "source": {
+        "id": "topmercato.com",
+        "name": "topmercato.com",
+        "websiteURL": "https://topmercato.com"
+      },
+      "teams": [
+        "man-united"
+      ],
+      "topics": [
+        "man-united"
+      ],
+      "reliability": "reported",
+      "sourceTier": "other",
+      "qualityScore": 80.2
+    },
+    {
+      "id": "gdelt-454ef1c9dc210ef46c614cc5",
+      "title": "PSG : Achraf Hakimi réagit aux choix tactiques surprises de Luis Enrique",
+      "summary": "Publication référencée chez footmercato.net. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://www.footmercato.net/a593980092196426749-psg-achraf-hakimi-reagit-aux-choix-tactiques-surprises-de-luis-enrique",
+      "imageURL": "https://assets-fr.imgfoot.com/media/cache/1200x675/hakimi-6ae5b279834e4.jpg",
+      "publishedAt": "2026-12-08T22:03:04.000Z",
+      "category": "news",
+      "source": {
+        "id": "footmercato.net",
+        "name": "footmercato.net",
+        "websiteURL": "https://footmercato.net"
+      },
+      "teams": [
+        "psg"
+      ],
+      "topics": [
+        "psg"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 80.2
+    },
+    {
+      "id": "gdelt-266c44125f48bfb2bf101235",
+      "title": "Real Betis : Dani Ceballos : \"Des similitudes avec le Malaga de Manuel Pellegrini\"",
+      "summary": "Publication référencée chez madeinfoot.ouest-france.fr. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://madeinfoot.ouest-france.fr/infos/article-real-betis-dani-ceballos-des-similitudes-avec-le-malaga-de-manuel-pellegrini-548390.html",
+      "imageURL": "https://s1.dmcdn.net/v/hchBc1h60k9dLqLld/x480",
+      "publishedAt": "2026-12-08T13:50:00.000Z",
+      "category": "news",
+      "source": {
+        "id": "madeinfoot.ouest-france.fr",
+        "name": "madeinfoot.ouest-france.fr",
+        "websiteURL": "https://madeinfoot.ouest-france.fr"
+      },
+      "teams": [
+        "real-betis",
+        "malaga"
+      ],
+      "topics": [
+        "real-betis",
+        "malaga"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 80.1
+    },
+    {
+      "id": "gdelt-af813b8cc0a0235af8fb534c",
+      "title": "Ligue Europa : L'UEFA a désigné l'arbitre de Stade Rennais - Dinamo Zagreb",
+      "summary": "Publication référencée chez madeinfoot.ouest-france.fr. Mercato Foot France ne reproduit pas le texte et renvoie vers la page originale.",
+      "url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-europa-l-uefa-a-designe-l-arbitre-de-stade-rennais-dinamo-zagreb-548540.html",
+      "imageURL": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/zoom/c3-20260828123042-5535.jpg",
+      "publishedAt": "2026-12-09T13:38:00.000Z",
+      "category": "news",
+      "source": {
+        "id": "madeinfoot.ouest-france.fr",
+        "name": "madeinfoot.ouest-france.fr",
+        "websiteURL": "https://madeinfoot.ouest-france.fr"
+      },
+      "teams": [
+        "rennes"
+      ],
+      "topics": [
+        "rennes",
+        "europa-league"
+      ],
+      "reliability": "reported",
+      "sourceTier": "recognized",
+      "qualityScore": 80
     }
   ],
-  "generatedAt": "2026-12-09T02:40:05.374Z",
+  "generatedAt": "2026-12-09T15:33:44.989Z",
   "stale": false
 }
